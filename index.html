@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ixabre Romanos Torcal | Program Manager, Customer Experience</title>
+<meta name="description" content="Program manager with 10+ years in customer experience, including 7+ years at Dropbox. Support launch readiness, AI implementation and process improvement. Based in Dublin.">
+<meta property="og:title" content="Ixabre Romanos Torcal | Program Manager, Customer Experience">
+<meta property="og:description" content="10+ years in customer experience, 7+ at Dropbox. Launch readiness, AI implementation, process improvement.">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='8' fill='%231E1919'/><text x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='%23F7F5F2' text-anchor='middle'>IR</text></svg>">
+<style>
+  /* Dropbox brand palette — brand.dropbox.com/color */
+  :root{
+    /* Core */
+    --blue:#0061FE; --coconut:#F7F5F2; --graphite:#1E1919;
+    /* Accents used */
+    --zen:#14C8EB; --lime:#B4DC19; --pink:#FFAFA5; --vargas:#FAD24B; --orchid:#C8AFF0; --cloud:#B4C8E1;
+    --ocean:#007891; --navy:#283750; --plum:#78286E; --canopy:#0F503C; --sunset:#FA551E;
+    /* Greys */
+    --g100:#EBE9E6; --g200:#DFDCD8; --g300:#D3CEC9; --g500:#A49B93; --g700:#736C64; --g800:#5B5650; --g900:#393633;
+
+    --ease:cubic-bezier(0.65,0,0.45,1); /* brand motion curve */
+    --head:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;
+    --body:"Inter","Helvetica Neue",Arial,sans-serif;
+    --maxw:1120px;
+    --r:4px; --r-lg:12px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:64px}
+  body{margin:0;font-family:var(--body);font-size:16px;line-height:1.6;color:var(--graphite);background:var(--coconut);-webkit-font-smoothing:antialiased}
+  a{color:var(--blue);text-underline-offset:3px}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  h1,h2,h3,.display{font-family:var(--head);font-weight:500;letter-spacing:-.025em;line-height:1.08;margin:0}
+  h2{font-size:clamp(32px,4.4vw,52px)}
+  h3{font-size:20px;letter-spacing:-.015em;line-height:1.25}
+  .eyebrow{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--g800)}
+  p{margin:0}
+
+  /* Nav */
+  nav.top{position:sticky;top:0;z-index:30;background:rgba(247,245,242,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--g200)}
+  nav.top .wrap{display:flex;align-items:center;height:60px;gap:28px}
+  .brand{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:600;color:var(--graphite);text-decoration:none;letter-spacing:-.01em}
+  .brand .mark{width:28px;height:28px;background:var(--blue);color:var(--coconut);display:grid;place-items:center;font-size:12px;border-radius:var(--r) var(--r) var(--r) 0}
+  nav.top ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0}
+  nav.top ul a{color:var(--g800);text-decoration:none;font-size:14.5px;font-weight:500;padding:6px 0;border-bottom:2px solid transparent;transition:color .25s var(--ease),border-color .25s var(--ease)}
+  nav.top ul a:hover,nav.top ul a.active{color:var(--graphite);border-color:var(--blue)}
+  .btn{display:inline-flex;align-items:center;gap:8px;font:600 15px/1 var(--body);text-decoration:none;padding:13px 18px;border-radius:var(--r);border:1.5px solid transparent;cursor:pointer;transition:background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
+  .btn.primary{background:var(--blue);color:#fff}
+  .btn.primary:hover{background:#0050D4}
+  .btn.outline{border-color:currentColor;color:inherit}
+  .btn.outline:hover{background:var(--coconut);color:var(--graphite);border-color:var(--coconut)}
+  .btn.small{padding:9px 14px;font-size:14px}
+  .btn svg{width:16px;height:16px}
+
+  /* Hero — Graphite plane with framework lines */
+  .hero{background:var(--graphite);color:var(--coconut);position:relative;overflow:hidden}
+  .hero .grid-lines{position:absolute;inset:0;pointer-events:none;
+    background-image:linear-gradient(to right,rgba(247,245,242,.07) 1px,transparent 1px);
+    background-size:calc(100% / 6) 100%}
+  .hero .wrap{position:relative;padding-top:88px;padding-bottom:0}
+  .hero .tagline{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:var(--g300);margin-bottom:28px}
+  .hero .tagline .pulse{width:8px;height:8px;border-radius:50%;background:var(--lime)}
+  .hero h1{font-size:clamp(48px,8.5vw,112px);letter-spacing:-.04em;line-height:.98}
+  .hero .role{font-family:var(--head);font-size:clamp(22px,2.8vw,32px);color:var(--zen);margin:22px 0 0;letter-spacing:-.02em;font-weight:500}
+  .hero .summary{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;margin-top:40px;padding-bottom:64px;align-items:end}
+  .hero .summary p{font-size:18.5px;line-height:1.6;color:var(--g200);max-width:640px}
+  .hero .summary p strong{color:#fff;font-weight:600}
+  .hero .actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(247,245,242,.16)}
+  .fact{padding:26px 24px 30px 0}
+  .fact + .fact{padding-left:24px;border-left:1px solid rgba(247,245,242,.16)}
+  .fact b{display:block;font-family:var(--head);font-weight:500;font-size:clamp(34px,4.4vw,56px);letter-spacing:-.035em;line-height:1;color:#fff}
+  .fact span{display:block;margin-top:10px;font-size:14px;color:var(--g500);line-height:1.45}
+
+  /* Sections */
+  section{padding:96px 0}
+  .sec-head{display:grid;grid-template-columns:260px 1fr;gap:40px;margin-bottom:48px;align-items:end}
+  .sec-head .eyebrow{padding-top:6px;border-top:2px solid var(--graphite);align-self:start;margin-top:14px}
+  .sec-head .intro{color:var(--g800);font-size:17px;max-width:620px;margin-top:14px}
+
+  /* Competencies */
+  .competencies{display:flex;flex-wrap:wrap;gap:10px}
+  .competencies li{list-style:none;background:#fff;border:1px solid var(--g200);border-radius:var(--r);padding:9px 14px;font-weight:500;font-size:15px}
+  .competencies{padding:0;margin:0}
+  .about{display:grid;grid-template-columns:260px 1fr;gap:40px}
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:36px}
+  .pillar{padding:26px;border-radius:var(--r-lg) var(--r-lg) var(--r-lg) 0}
+  .pillar h3{margin-bottom:10px}
+  .pillar p{font-size:15.5px}
+  .pillar.p1{background:var(--blue);color:#fff}
+  .pillar.p2{background:var(--zen);color:var(--graphite)}
+  .pillar.p3{background:var(--vargas);color:var(--graphite)}
+
+  /* Career map */
+  #career{background:#fff;border-top:1px solid var(--g200);border-bottom:1px solid var(--g200)}
+  .map{position:relative;--nw:110px}
+  .map .years{display:grid;grid-template-columns:repeat(14,minmax(0,1fr));font-size:12.5px;color:var(--g700);font-weight:500;border-bottom:1px solid var(--g200);padding-bottom:8px;margin-left:var(--nw)}
+  .map .years span{border-left:1px solid var(--g200);padding-left:5px;white-space:nowrap}
+  .tl-row{display:flex;align-items:stretch;border-bottom:1px solid var(--g100)}
+  .tl-name{width:var(--nw);flex:none;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--g700);display:flex;align-items:center}
+  .tl-body{position:relative;flex:1;min-width:0}
+  .tl-bar{position:absolute;left:0;right:0;height:20px;background:repeating-linear-gradient(to right,transparent 0,transparent calc(100%/14 - 1px),var(--g100) calc(100%/14 - 1px),var(--g100) calc(100%/14))}
+  .seg{position:absolute;top:0;bottom:0;border-radius:var(--r) var(--r) var(--r) 0}
+  .tl-label{position:absolute;z-index:2;max-width:200px;background:#fff;padding:2px 0 2px 9px;border-left:3px solid var(--c);line-height:1.3}
+  .tl-label strong{display:block;font-size:13.5px;font-weight:600;color:var(--graphite)}
+  .tl-label span{display:block;font-size:12px;color:var(--g700);margin-top:2px}
+  .tl-line{position:absolute;z-index:1;width:1px;background:var(--g300)}
+  .c-citi{--c:var(--navy)} .c-dbx1{--c:var(--cloud)} .c-dbx2{--c:var(--blue)} .c-dbx3{--c:var(--zen)} .c-dbx4{--c:var(--graphite)} .c-edu{--c:var(--orchid)}
+  .seg{background:var(--c)}
+  .map .legend{margin:16px 0 0;font-size:13px;color:var(--g700)}
+  @media (max-width:760px){
+    .map{--nw:0px}
+    .tl-row{flex-direction:column}
+    .tl-name{padding-top:18px}
+    .tl-body{flex:none;width:100%}
+    .tl-label{max-width:150px}
+    .tl-label strong{font-size:12.5px}
+    .tl-label span{font-size:11.5px}
+    .map .years{font-size:10.5px}
+    .map .years span{padding-left:3px}
+    .map .years span:nth-child(even){color:transparent;border-left-color:transparent}
+  }
+
+  /* Programs (STAR) */
+  .programs{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .prog{background:#fff;border:1px solid var(--g200);border-radius:var(--r-lg) var(--r-lg) var(--r-lg) 0;display:flex;flex-direction:column;overflow:hidden}
+  .prog .top{padding:26px 26px 22px}
+  .prog .top .eyebrow{margin-bottom:14px}
+  .prog .metric{font-family:var(--head);font-size:clamp(40px,4.6vw,56px);letter-spacing:-.04em;line-height:1;font-weight:500}
+  .prog .metric-sub{font-size:14.5px;margin-top:8px;font-weight:500}
+  .prog.c0 .top{background:var(--vargas)}
+  .prog.c1 .top{background:var(--lime)}
+  .prog.c2 .top{background:var(--pink)}
+  .prog.c3 .top{background:var(--cloud)}
+  .prog dl{margin:0;padding:22px 26px 26px;display:grid;gap:14px;flex:1}
+  .prog dt{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--g700)}
+  .prog dd{margin:2px 0 0;font-size:15px}
+  .prog .tags{padding:0 26px 24px}
+
+  /* Experience */
+  .employer{display:grid;grid-template-columns:260px 1fr;gap:40px;padding:40px 0;border-top:1px solid var(--g300)}
+  .employer:first-of-type{border-top:2px solid var(--graphite)}
+  .employer .who h3{font-size:28px;letter-spacing:-.025em}
+  .employer .who p{color:var(--g700);font-size:14.5px;margin-top:6px}
+  .co{display:flex;align-items:center;gap:14px}
+  .logo{width:48px;height:48px;flex:none;object-fit:contain;background:#fff;border:1px solid var(--g200);border-radius:var(--r-lg) var(--r-lg) var(--r-lg) 0;padding:8px}
+  .logo.fallback{display:grid;place-items:center;font:600 20px var(--head);color:var(--graphite)}
+  .employer .who p.co-type{margin-top:12px;font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--g800)}
+  .employer .who .tenure{display:inline-block;margin-top:14px;font-size:13px;font-weight:600;background:var(--graphite);color:var(--coconut);padding:4px 10px;border-radius:var(--r)}
+  .roles{display:grid;gap:0}
+  .role{position:relative;padding:0 0 34px 30px}
+  .role:last-child{padding-bottom:0}
+  .role::before{content:"";position:absolute;left:5px;top:24px;bottom:-4px;width:2px;background:var(--g200)}
+  .role:last-child::before{display:none}
+  .role::after{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;border-radius:3px 3px 3px 0;background:var(--blue)}
+  .role.past::after{background:var(--g500)}
+  .role .when{font-size:13.5px;font-weight:600;color:var(--g700)}
+  .role h4{font-family:var(--head);font-weight:500;font-size:21px;letter-spacing:-.015em;margin:2px 0 10px;line-height:1.25}
+  .role ul{margin:0;padding-left:18px}
+  .role li{margin-bottom:7px}
+  .role li::marker{color:var(--g500)}
+  .hl{background:linear-gradient(transparent 58%,rgba(180,220,25,.55) 58%);font-weight:600;padding:0 2px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .tag{font-size:12.5px;font-weight:600;padding:4px 10px;border-radius:var(--r);background:var(--g100);color:var(--g900)}
+
+  /* Education */
+  .edu{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .edu-card{background:#fff;border:1px solid var(--g200);border-radius:var(--r-lg) var(--r-lg) var(--r-lg) 0;padding:26px;display:flex;flex-direction:column;gap:8px}
+  .edu-card .when{font-size:13.5px;font-weight:600;color:var(--g700)}
+  .edu-card .school{color:var(--g800)}
+  .edu-card .thesis{font-size:14.5px;color:var(--g800);border-left:2px solid var(--orchid);padding-left:12px;margin-top:6px}
+  .badge{align-self:flex-start;margin-top:auto;font-size:12.5px;font-weight:700;padding:5px 10px;border-radius:var(--r);background:var(--orchid)}
+  .edu-card.top-grade .badge{background:var(--vargas)}
+
+  /* Skills */
+  .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .skill-col h3{font-size:17px;padding-top:12px;border-top:2px solid var(--graphite);margin-bottom:14px}
+  .skill-col ul{list-style:none;margin:0;padding:0}
+  .skill-col li{padding:9px 0;border-bottom:1px solid var(--g200);font-size:15px}
+
+  /* Contact — Blue plane */
+  #contact{background:var(--blue);color:#fff;position:relative;overflow:hidden}
+  #contact .grid-lines{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(to right,rgba(255,255,255,.12) 1px,transparent 1px);background-size:calc(100% / 6) 100%}
+  #contact .wrap{position:relative}
+  #contact h2{font-size:clamp(40px,6vw,80px);letter-spacing:-.04em;max-width:900px}
+  #contact p.lead{font-size:19px;max-width:640px;margin:22px 0 40px;color:#E3ECFF}
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid rgba(255,255,255,.3)}
+  .contact-grid a{display:block;padding:24px 24px 28px 0;color:#fff;text-decoration:none;transition:background .3s var(--ease)}
+  .contact-grid a + a{padding-left:24px;border-left:1px solid rgba(255,255,255,.3)}
+  .contact-grid a:hover strong{text-decoration:underline}
+  .contact-grid small{display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;color:#CFE0FF;margin-bottom:6px;font-weight:600}
+  .contact-grid strong{font-family:var(--head);font-weight:500;font-size:21px;letter-spacing:-.015em;word-break:break-word}
+  footer{background:var(--graphite);color:var(--g500);font-size:13.5px;padding:22px 0}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+  /* Motion: subtle, brand easing */
+  .reveal{opacity:0;transform:translateY(16px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+  .reveal.in{opacity:1;transform:none}
+  .seg{transform-origin:left;transition:transform .9s var(--ease)}
+  .map:not(.in) .seg{transform:scaleX(0)}
+  @media (prefers-reduced-motion:reduce){.reveal,.seg{opacity:1!important;transform:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+  /* Responsive */
+  @media (max-width:960px){
+    nav.top ul{display:none}
+    .hero .summary{grid-template-columns:1fr;gap:28px}
+    .hero .actions{justify-content:flex-start}
+    .facts{grid-template-columns:repeat(2,1fr)}
+    .fact:nth-child(3){padding-left:0;border-left:0}
+    .fact:nth-child(n+3){border-top:1px solid rgba(247,245,242,.16)}
+    .sec-head,.about,.employer{grid-template-columns:1fr;gap:16px}
+    .pillars,.programs,.edu{grid-template-columns:1fr}
+    .skills{grid-template-columns:repeat(2,1fr)}
+    .contact-grid{grid-template-columns:1fr}
+    .contact-grid a + a{padding-left:0;border-left:0;border-top:1px solid rgba(255,255,255,.3)}
+    section{padding:72px 0}
+  }
+  @media (max-width:560px){
+    .wrap{padding:0 20px}
+    .skills{grid-template-columns:1fr}
+    .fact{padding-right:12px}
+    .fact + .fact{padding-left:12px}
+    .fact:nth-child(3){padding-left:0}
+    nav.top .btn{display:none}
+  }
+
+  /* Print: clean, ink-friendly */
+  @media print{
+    @page{margin:14mm}
+    nav.top,.hero .actions,.grid-lines,footer,#career{display:none!important}
+    body{background:#fff;font-size:11px}
+    .hero,#contact{background:#fff!important;color:var(--graphite)!important}
+    .hero .wrap{padding-top:0}
+    .hero h1{font-size:40px}.hero .role{color:var(--blue)}
+    .hero .summary{padding-bottom:16px;margin-top:14px}.hero .summary p,.hero .summary p strong{color:var(--graphite)}
+    .fact b{color:var(--graphite);font-size:28px}.facts,.fact+.fact{border-color:var(--g300)}
+    section{padding:22px 0}
+    .reveal{opacity:1!important;transform:none!important}
+    .employer,.prog,.edu-card{break-inside:avoid}
+    #contact h2,#contact p.lead,.contact-grid a,.contact-grid small{color:var(--graphite)!important}
+    .contact-grid,.contact-grid a+a{border-color:var(--g300)!important}
+  }
+</style>
+</head>
+<body>
+
+<nav class="top" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="mark">IR</span>Ixabre Romanos Torcal</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#career">Career</a></li>
+      <li><a href="#programs">Results</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+    </ul>
+    <a class="btn primary small" href="#contact">Contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="grid-lines" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="tagline"><span class="pulse"></span>Dublin, Ireland · English &amp; Spanish</div>
+    <h1>Ixabre<br>Romanos Torcal</h1>
+    <p class="role">Launch Operations Program Manager · Dropbox</p>
+    <div class="summary">
+      <p>Program manager with <strong>10+ years in customer-facing roles</strong> across banking and SaaS, including <strong>7+ years at Dropbox</strong>. I lead support launch readiness for Dropbox's Customer Experience &amp; Success (CXS) organisation, and previously led delivery of its AI-first support program.</p>
+      <div class="actions">
+        <a class="btn primary" href="cv.pdf" download><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 2v9M4 7l4 4 4-4M2 14h12"/></svg>Download CV</a>
+        <a class="btn outline" href="mailto:ixabrearagon@gmail.com">Email me</a>
+      </div>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>55</b><span>product launches supported in 2026</span></div>
+      <div class="fact"><b>139K</b><span>minutes saved with AI support tooling, H1 2025</span></div>
+      <div class="fact"><b>€1M+</b><span>revenue impact from SMB accounts, 2020</span></div>
+      <div class="fact"><b>10+</b><span>years in customer experience</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">01 · Profile</div>
+      <div>
+        <h2>Program management for customer support</h2>
+        <p class="intro">I work across Product, Engineering and support teams to get product changes, new tools and processes ready for customers and the agents who help them.</p>
+      </div>
+    </div>
+    <div class="about">
+      <div></div>
+      <div>
+        <div class="pillars">
+          <div class="pillar p1 reveal"><h3>Launch readiness</h3><p>Readiness plans for product launches, covering agent enablement, knowledge content, tooling and release communications.</p></div>
+          <div class="pillar p2 reveal"><h3>AI in support operations</h3><p>Implementation of AI support tooling, with agent and customer enablement and adoption tracked against business goals.</p></div>
+          <div class="pillar p3 reveal"><h3>Process improvement</h3><p>Gap analysis, impact/effort prioritisation and new process design, informed by a Master's in User Experience.</p></div>
+        </div>
+        <p class="eyebrow reveal" style="margin-bottom:14px">Core competencies</p>
+        <ul class="competencies reveal">
+          <li>Support launch readiness</li><li>Program &amp; portfolio management</li><li>Cross-functional alignment</li>
+          <li>Stakeholder management</li><li>AI implementation</li><li>Enablement &amp; adoption</li><li>Process improvement</li>
+          <li>Voice of the customer</li><li>Agile delivery</li><li>Renewals &amp; provisioning operations</li><li>SQL reporting</li><li>UX research</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="career">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">02 · Timeline</div>
+      <div><h2>2013 to present</h2><p class="intro">Roles and qualifications by year.</p></div>
+    </div>
+    <div class="map" id="map" data-start="2013-01" data-end="2026-12">
+      <div class="years" aria-hidden="true"><span>2013</span><span>2014</span><span>2015</span><span>2016</span><span>2017</span><span>2018</span><span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+      <div class="tl-row"><div class="tl-name">Work</div><div class="tl-body"><div class="tl-bar">
+            <div class="seg c-citi" data-from="2016-02" data-to="2019-01" data-title="EMEA Global Client Experience" data-sub="Citibank · 2016 – 2019"></div>
+            <div class="seg c-dbx1" data-from="2019-02" data-to="2021-01" data-title="Customer Experience, Renewals &amp; Provisioning Specialist" data-sub="Dropbox · 2019 – 2021"></div>
+            <div class="seg c-dbx2" data-from="2021-10" data-to="2024-09" data-title="CXS Provisioning Specialist &amp; Program Manager" data-sub="Dropbox · 2021 – 2024"></div>
+            <div class="seg c-dbx3" data-from="2024-10" data-to="2025-09" data-title="CXS AI Implementation Program Manager" data-sub="Dropbox · 2024 – 2025"></div>
+            <div class="seg c-dbx4" data-from="2025-10" data-to="2026-12" data-title="CXS Launch Operations Program Manager" data-sub="Dropbox · 2025 – Present"></div>
+      </div></div></div>
+      <div class="tl-row"><div class="tl-name">Education</div><div class="tl-body"><div class="tl-bar">
+            <div class="seg c-edu" data-from="2013-09" data-to="2015-07" data-title="Higher Certificate, Telecommunications &amp; Computer Systems" data-sub="Tiempos Modernos · 2013 – 2015"></div>
+            <div class="seg c-edu" data-from="2017-09" data-to="2021-04" data-title="BA (Hons) Marketing, Digital Media &amp; Cloud Computing" data-sub="Dublin Business School · 2017 – 2021"></div>
+            <div class="seg c-edu" data-from="2021-09" data-to="2022-07" data-title="Master's Degree in User Experience" data-sub="La Salle · 2021 – 2022"></div>
+      </div></div></div>
+      <p class="legend">The BA and the Master's were completed while working.</p>
+    </div>
+  </div>
+</section>
+
+<section id="programs">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">03 · Results</div>
+      <div><h2>Selected results</h2><p class="intro">Context, approach and outcome for four programs.</p></div>
+    </div>
+    <div class="programs">
+      <article class="prog c0 reveal">
+        <div class="top"><div class="eyebrow">Dropbox · 2025–present</div><div class="metric">55</div><div class="metric-sub">product launches supported in 2026</div></div>
+        <dl>
+          <div><dt>Context</dt><dd>Each product change needs support teams ready before it reaches customers.</dd></div>
+          <div><dt>Approach</dt><dd>Own the CXS readiness plan for each launch: support impact assessment, agent tooling, knowledge content and release communications, aligned with Product and Engineering.</dd></div>
+          <div><dt>Outcome</dt><dd>55 launches supported in 2026, with readiness delivered ahead of rollout.</dd></div>
+        </dl>
+        <div class="tags"><span class="tag">Launch readiness</span><span class="tag">Enablement</span><span class="tag">Release comms</span></div>
+      </article>
+      <article class="prog c1 reveal">
+        <div class="top"><div class="eyebrow">Dropbox · 2024–2025</div><div class="metric">139K min</div><div class="metric-sub">saved in H1 2025 (≈ 2,300 hours)</div></div>
+        <dl>
+          <div><dt>Context</dt><dd>CXS set an AI-first direction for customer support.</dd></div>
+          <div><dt>Approach</dt><dd>Led the definition and delivery of the technology implementation, including agent and customer enablement.</dd></div>
+          <div><dt>Outcome</dt><dd>69,000 minutes saved in Q1 2025 and 70,000 in Q2 2025.</dd></div>
+        </dl>
+        <div class="tags"><span class="tag">AI implementation</span><span class="tag">Adoption</span><span class="tag">Program delivery</span></div>
+      </article>
+      <article class="prog c2 reveal">
+        <div class="top"><div class="eyebrow">Dropbox · 2019–2020</div><div class="metric">€1M+</div><div class="metric-sub">revenue impact in 2020</div></div>
+        <dl>
+          <div><dt>Context</dt><dd>A growing base of SMB customers needed scalable account support.</dd></div>
+          <div><dt>Approach</dt><dd>Managed renewals and provisioning for SMB accounts at scale, working with Deal Desk, Channel Operations, Finance and Technology.</dd></div>
+          <div><dt>Outcome</dt><dd>More than €1M in revenue impact during 2020.</dd></div>
+        </dl>
+        <div class="tags"><span class="tag">Account management</span><span class="tag">Renewals</span><span class="tag">Stakeholders</span></div>
+      </article>
+      <article class="prog c3 reveal">
+        <div class="top"><div class="eyebrow">Citibank · 2016–2019</div><div class="metric">50 / week</div><div class="metric-sub">manual emails removed</div></div>
+        <dl>
+          <div><dt>Context</dt><dd>Client requests arriving by email were logged manually.</dd></div>
+          <div><dt>Approach</dt><dd>Implemented automatic ticket logging in the CRM.</dd></div>
+          <div><dt>Outcome</dt><dd>50 fewer manual emails per week for the EMEA client experience team.</dd></div>
+        </dl>
+        <div class="tags"><span class="tag">Automation</span><span class="tag">CRM</span><span class="tag">Process improvement</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">04 · Experience</div>
+      <div><h2>Professional experience</h2></div>
+    </div>
+
+    <div class="employer reveal">
+      <div class="who">
+        <div class="co"><img class="logo" src="https://www.google.com/s2/favicons?domain=dropbox.com&amp;sz=128" alt="Dropbox logo" width="48" height="48" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo fallback',textContent:'D'}))"><h3>Dropbox</h3></div>
+        <p class="co-type">Global SaaS company</p>
+        <p>Customer Experience &amp; Success (CXS) · Dublin</p>
+        <span class="tenure">2019 – present · 4 roles</span>
+      </div>
+      <div class="roles">
+        <div class="role">
+          <div class="when">Sep 2025 – Present · Dublin</div>
+          <h4>CXS Launch Operations Program Manager</h4>
+          <ul>
+            <li>Own support launch readiness for CXS, partnering with Product, Engineering and customer-facing teams on each release.</li>
+            <li>Supported <span class="hl">55 product launches in 2026</span>.</li>
+            <li>Assess the support impact of upcoming product changes and define readiness requirements for agents.</li>
+            <li>Coordinate launch deliverables (tooling, knowledge content and release communications) and track them through rollout to minimise customer friction.</li>
+          </ul>
+        </div>
+        <div class="role">
+          <div class="when">Sep 2024 – Sep 2025 · Dublin (remote)</div>
+          <h4>CXS AI Implementation Program Manager</h4>
+          <ul>
+            <li>Led delivery of the CXS AI-first support program, from requirements definition through implementation.</li>
+            <li>Managed agent and customer enablement for the new AI tooling and aligned milestones with CXS business goals.</li>
+            <li>Saved <span class="hl">69,000 minutes in Q1 2025</span> and <span class="hl">70,000 minutes in Q2 2025</span>.</li>
+          </ul>
+        </div>
+        <div class="role past">
+          <div class="when">Oct 2021 – Sep 2024 · Dublin (remote)</div>
+          <h4>CXS Provisioning Specialist &amp; Program Manager</h4>
+          <ul>
+            <li>Managed a portfolio of <span class="hl">4–5 concurrent cross-functional projects</span>, each aligned with CXS and company objectives.</li>
+            <li>Built project plans in line with departmental strategy and organisational goals.</li>
+            <li>Identified process gaps and prioritised improvements using an impact/effort matrix; designed and rolled out new processes.</li>
+            <li>Ran a monthly product feedback loop with Engineering and recommended UX improvements for CXS-owned projects.</li>
+            <li>Worked with stakeholders in an agile setup to improve the product and internal tools; took part in hiring and onboarding.</li>
+          </ul>
+        </div>
+        <div class="role past">
+          <div class="when">Feb 2019 – Jan 2021 · Dublin</div>
+          <h4>Customer Experience, Renewals &amp; Provisioning Specialist</h4>
+          <ul>
+            <li>Subject-matter expert for the operations team, supporting internal and external customers globally between Sales and CX Systems.</li>
+            <li>Managed a scaled portfolio of fast-growing SMB accounts, with <span class="hl">€1M+ revenue impact in 2020</span>.</li>
+            <li>Worked with Deal Desk, Channel Operations, Finance and Technology on renewals and account provisioning.</li>
+            <li>Identified and quantified an inefficiency in the internal Zingtree tool through ticket and escalation analysis.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="employer reveal">
+      <div class="who">
+        <div class="co"><img class="logo" src="https://www.google.com/s2/favicons?domain=citi.com&amp;sz=128" alt="Citi logo" width="48" height="48" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo fallback',textContent:'C'}))"><h3>Citibank</h3></div>
+        <p class="co-type">Global bank</p>
+        <p>EMEA Client Experience · Dublin</p>
+        <span class="tenure">2016 – 2019 · 3 years</span>
+      </div>
+      <div class="roles">
+        <div class="role past">
+          <div class="when">Feb 2016 – Jan 2019 · Dublin</div>
+          <h4>EMEA Global Client Experience</h4>
+          <ul>
+            <li>Managed the top 5 platinum client accounts in EMEA and maintained long-term partnerships with them.</li>
+            <li>Project owner for the Citibank API project, coordinating clients and technical teams on data migration and secure data transfer.</li>
+            <li>Automated ticket logging in the CRM, <span class="hl">removing 50 manual emails per week</span>.</li>
+            <li>Trained clients on the platform's capabilities to help them meet their business goals.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education" style="background:#fff;border-top:1px solid var(--g200);border-bottom:1px solid var(--g200)">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">05 · Education</div>
+      <div><h2>Education</h2></div>
+    </div>
+    <div class="edu">
+      <div class="edu-card reveal">
+        <div class="when">Sep 2021 – Jul 2022 · Barcelona</div>
+        <h3>Master's Degree in User Experience</h3>
+        <div class="school">La Salle</div>
+        <div class="thesis">"An improvement of the CUPRA car configurator's user experience"</div>
+        <span class="badge">Final grade 80%</span>
+      </div>
+      <div class="edu-card top-grade reveal">
+        <div class="when">Sep 2017 – Apr 2021 · Dublin</div>
+        <h3>BA (Hons) Marketing, Digital Media &amp; Cloud Computing</h3>
+        <div class="school">Dublin Business School</div>
+        <div class="thesis">"How consumer behavior adapts to a global pandemic in Ireland, and its effects on industry"</div>
+        <span class="badge">First Class Honours</span>
+      </div>
+      <div class="edu-card reveal">
+        <div class="when">Sep 2013 – Jul 2015 · Zaragoza</div>
+        <h3>Higher Certificate in Telecommunications &amp; Computer Systems</h3>
+        <div class="school">Tiempos Modernos School</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">06 · Skills</div>
+      <div><h2>Skills</h2></div>
+    </div>
+    <div class="skills">
+      <div class="skill-col reveal"><h3>Program management</h3><ul>
+        <li>Project and program planning</li><li>Agile delivery</li><li>Impact/effort prioritisation</li><li>SWOT, PESTLE, Business Model Canvas, 7Ps</li><li>Hiring and onboarding</li></ul></div>
+      <div class="skill-col reveal"><h3>Technical and data</h3><ul>
+        <li>Cloud, SaaS and IaaS</li><li>SQL for measurement and reporting</li><li>AI support tooling</li><li>HTML, CSS, Bootstrap</li><li>UX research and design</li></ul></div>
+      <div class="skill-col reveal"><h3>Marketing</h3><ul>
+        <li>Marketing strategy</li><li>SEO and SEM</li><li>Google Ads and Facebook campaigns</li><li>Customer-centric approach</li></ul></div>
+      <div class="skill-col reveal"><h3>Interpersonal</h3><ul>
+        <li>Communicating technical topics to non-technical audiences</li><li>Influencing stakeholders</li><li>Active listening</li><li>Emotional intelligence</li><li>Independent and adaptable</li></ul></div>
+    </div>
+    <div class="pillars" style="margin:48px 0 0">
+      <div class="pillar reveal" style="background:var(--g100)"><h3>Languages</h3><p>English and Spanish (bilingual).</p></div>
+      <div class="pillar reveal" style="background:var(--g100)"><h3>Sport</h3><p>Handball (15 years) and skiing (17 years).</p></div>
+      <div class="pillar reveal" style="background:var(--g100)"><h3>Interests</h3><p>International cuisine.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="grid-lines" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 class="reveal">Get in touch</h2>
+    <p class="lead reveal">Open to program management roles in CX operations, launch readiness and AI enablement. More detail on any of the work above is available on request.</p>
+    <div class="contact-grid reveal">
+      <a href="mailto:ixabrearagon@gmail.com"><small>Email</small><strong>ixabrearagon@gmail.com</strong></a>
+      <!-- Replace YOUR-PROFILE with your LinkedIn profile URL -->
+      <a href="https://www.linkedin.com/in/YOUR-PROFILE/" target="_blank" rel="noopener"><small>LinkedIn</small><strong>View profile →</strong></a>
+      <a href="cv.pdf" download><small>CV</small><strong>Download PDF ↓</strong></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Ixabre Romanos Torcal</span><span>Updated December 2026</span></div>
+</footer>
+
+<script>
+  // Career timeline: one line per track, labels placed outside the bar in non-overlapping lanes
+  const map = document.getElementById('map');
+  const ym = s => { const [y, m] = s.split('-').map(Number); return y * 12 + (m - 1); };
+  const start = ym(map.dataset.start), span = ym(map.dataset.end) + 1 - start;
+  function layoutTimeline() {
+    map.querySelectorAll('.tl-body').forEach(body => {
+      body.querySelectorAll('.tl-label,.tl-line').forEach(n => n.remove());
+      const bar = body.querySelector('.tl-bar'), W = body.clientWidth, BAR = 20, GAP = 12, PAD = 16;
+      const items = [...bar.querySelectorAll('.seg')].map(s => {
+        const a = ym(s.dataset.from) - start, b = ym(s.dataset.to) + 1 - start;
+        s.style.left = (a / span * 100) + '%';
+        s.style.width = `calc(${(b - a) / span * 100}% - 2px)`;
+        const lab = document.createElement('div');
+        lab.className = 'tl-label ' + [...s.classList].find(c => c.startsWith('c-'));
+        lab.innerHTML = `<strong>${s.dataset.title}</strong><span>${s.dataset.sub}</span>`;
+        body.appendChild(lab);
+        const segX = a / span * W, w = lab.offsetWidth;
+        return { lab, segX, w, h: lab.offsetHeight, x: Math.max(0, Math.min(segX, W - w)) };
+      });
+      // Greedy lane assignment: above-0, below-0, above-1, below-1 ...
+      const lanes = { up: [], down: [] };
+      items.forEach(it => {
+        for (let k = 0; ; k++) {
+          const side = k % 2 ? 'down' : 'up', i = k >> 1;
+          lanes[side][i] = lanes[side][i] || [];
+          if (lanes[side][i].every(o => it.x + it.w + GAP <= o.x || o.x + o.w + GAP <= it.x)) {
+            lanes[side][i].push(it); it.side = side; it.lane = i; break;
+          }
+        }
+      });
+      const laneH = Math.max(...items.map(i => i.h)) + 10;
+      const up = lanes.up.filter(l => l.length).length, down = lanes.down.filter(l => l.length).length;
+      const barTop = PAD + up * laneH + 4;
+      bar.style.top = barTop + 'px';
+      body.style.height = (barTop + BAR + 4 + down * laneH + PAD) + 'px';
+      items.forEach(it => {
+        const top = it.side === 'up' ? barTop - 4 - (it.lane + 1) * laneH + (laneH - it.h) : barTop + BAR + 4 + it.lane * laneH + 6;
+        Object.assign(it.lab.style, { left: it.x + 'px', top: top + 'px' });
+        const line = document.createElement('div');
+        line.className = 'tl-line';
+        const lx = Math.min(it.segX + 2, W - 1);
+        const y1 = it.side === 'up' ? top + it.h : barTop + BAR, y2 = it.side === 'up' ? barTop : top;
+        Object.assign(line.style, { left: lx + 'px', top: y1 + 'px', height: Math.max(0, y2 - y1) + 'px' });
+        body.appendChild(line);
+      });
+    });
+  }
+  layoutTimeline();
+  document.fonts && document.fonts.ready.then(layoutTimeline);
+  let rT; addEventListener('resize', () => { clearTimeout(rT); rT = setTimeout(layoutTimeline, 120); });
+
+  // Reveal on scroll
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), { threshold: .12 });
+  document.querySelectorAll('.reveal, #map').forEach(el => io.observe(el));
+
+  // Active nav link
+  const links = [...document.querySelectorAll('nav.top ul a')];
+  const spy = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+  }), { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
+</script>
+</body>
+</html>

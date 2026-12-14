@@ -48,6 +48,8 @@
   nav.top ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0}
   nav.top ul a{color:var(--g800);text-decoration:none;font-size:14.5px;font-weight:500;padding:6px 0;border-bottom:2px solid transparent;transition:color .25s var(--ease),border-color .25s var(--ease)}
   nav.top ul a:hover,nav.top ul a.active{color:var(--graphite);border-color:var(--blue)}
+  nav.top .m-only{display:none}
+  nav.top .progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--blue)}
   .btn{display:inline-flex;align-items:center;gap:8px;font:600 15px/1 var(--body);text-decoration:none;padding:13px 18px;border-radius:var(--r);border:1.5px solid transparent;cursor:pointer;transition:background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
   .btn.primary{background:var(--blue);color:#fff}
   .btn.primary:hover{background:#0050D4}
@@ -86,6 +88,10 @@
   .competencies{display:flex;flex-wrap:wrap;gap:10px}
   .competencies li{list-style:none;background:#fff;border:1px solid var(--g200);border-radius:var(--r);padding:9px 14px;font-weight:500;font-size:15px}
   .competencies{padding:0;margin:0}
+  @media (max-width:760px){
+    .competencies{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .competencies li{display:flex;align-items:center;font-size:13.5px;line-height:1.3;padding:9px 11px}
+  }
   .about{display:grid;grid-template-columns:260px 1fr;gap:40px}
   .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:36px}
   .pillar{padding:26px;border-radius:var(--r-lg) var(--r-lg) var(--r-lg) 0}
@@ -112,17 +118,27 @@
   .c-citi{--c:var(--navy)} .c-dbx1{--c:var(--cloud)} .c-dbx2{--c:var(--blue)} .c-dbx3{--c:var(--zen)} .c-dbx4{--c:var(--graphite)} .c-edu{--c:var(--orchid)}
   .seg{background:var(--c)}
   .map .legend{margin:16px 0 0;font-size:13px;color:var(--g700)}
+  .swipe-hint{display:none}
+  .map-wrap{position:relative}
+  .swipe-cue{display:none}
+  @keyframes cue-swipe{0%,100%{transform:translateX(-26px) rotate(-8deg)}50%{transform:translateX(26px) rotate(8deg)}}
+  @keyframes cue-in{from{opacity:0}to{opacity:1}}
   @media (max-width:760px){
-    .map{--nw:0px}
+    .map-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -20px;padding:0 20px 8px;scrollbar-width:thin}
+    .map{min-width:820px;--nw:0px}
     .tl-row{flex-direction:column}
-    .tl-name{padding-top:18px}
+    .tl-name{position:sticky;left:0;width:max-content;padding-top:18px;z-index:3}
     .tl-body{flex:none;width:100%}
-    .tl-label{max-width:150px}
-    .tl-label strong{font-size:12.5px}
-    .tl-label span{font-size:11.5px}
-    .map .years{font-size:10.5px}
-    .map .years span{padding-left:3px}
-    .map .years span:nth-child(even){color:transparent;border-left-color:transparent}
+    .swipe-hint{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--blue);margin:0 0 14px}
+    .swipe-hint svg{width:18px;height:18px}
+    .swipe-cue{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;position:absolute;top:0;bottom:0;left:-20px;right:-20px;z-index:5;pointer-events:none;
+      background:rgba(255,255,255,.78);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);
+      animation:cue-in .5s var(--ease) both;transition:opacity .4s var(--ease)}
+    .swipe-cue.gone{opacity:0}
+    .cue-pill{display:flex;align-items:center;gap:6px;background:rgba(30,25,25,.82);color:#fff;border-radius:999px;padding:12px 16px;box-shadow:0 8px 24px rgba(30,25,25,.25)}
+    .cue-hand{width:44px;height:44px;animation:cue-swipe 1.6s var(--ease) infinite}
+    .cue-arrow{width:20px;height:20px;opacity:.75}
+    .cue-text{font-size:14px;font-weight:600;color:var(--graphite)}
   }
 
   /* Programs (STAR) */
@@ -206,7 +222,14 @@
 
   /* Responsive */
   @media (max-width:960px){
-    nav.top ul{display:none}
+    nav.top .wrap{gap:12px;height:56px}
+    nav.top ul{flex:1;min-width:0;overflow-x:auto;scrollbar-width:none;gap:6px;margin:0;padding:0 2px;
+      -webkit-mask-image:linear-gradient(to right,transparent 0,#000 12px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(to right,transparent 0,#000 12px,#000 calc(100% - 24px),transparent)}
+    nav.top ul::-webkit-scrollbar{display:none}
+    nav.top ul a{display:block;white-space:nowrap;padding:7px 13px;border:0;border-radius:999px;font-size:14px;background:transparent}
+    nav.top ul a.active{background:var(--blue);color:#fff}
+    nav.top .m-only{display:block}
+    nav.top .btn{display:none}
     .hero .summary{grid-template-columns:1fr;gap:28px}
     .hero .actions{justify-content:flex-start}
     .facts{grid-template-columns:repeat(2,1fr)}
@@ -225,7 +248,7 @@
     .fact{padding-right:12px}
     .fact + .fact{padding-left:12px}
     .fact:nth-child(3){padding-left:0}
-    nav.top .btn{display:none}
+    nav.top .brand .name{display:none}
   }
 
   /* Print: clean, ink-friendly */
@@ -250,17 +273,19 @@
 
 <nav class="top" aria-label="Main">
   <div class="wrap">
-    <a class="brand" href="#top"><span class="mark">IR</span>Ixabre Romanos Torcal</a>
+    <a class="brand" href="#top"><span class="mark">IR</span><span class="name">Ixabre Romanos Torcal</span></a>
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#career">Career</a></li>
-      <li><a href="#programs">Results</a></li>
       <li><a href="#experience">Experience</a></li>
+      <li><a href="#programs">Results</a></li>
       <li><a href="#education">Education</a></li>
       <li><a href="#skills">Skills</a></li>
+      <li class="m-only"><a href="#contact">Contact</a></li>
     </ul>
     <a class="btn primary small" href="#contact">Contact</a>
   </div>
+  <div class="progress" id="progress"></div>
 </nav>
 
 <header class="hero" id="top">
@@ -321,6 +346,17 @@
       <div class="eyebrow">02 · Timeline</div>
       <div><h2>2013 to present</h2><p class="intro">Roles and qualifications by year.</p></div>
     </div>
+    <p class="swipe-hint"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6 2 10l4 4M14 6l4 4-4 4M2 10h16"/></svg>Swipe sideways to see the full timeline</p>
+    <div class="map-wrap">
+    <div class="swipe-cue" id="swipeCue" aria-hidden="true">
+      <div class="cue-pill">
+        <svg class="cue-arrow l" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <svg class="cue-hand" viewBox="0 0 24 24"><path fill="currentColor" d="M9 11.24V7.5C9 6.12 10.12 5 11.5 5S14 6.12 14 7.5v3.74c1.21-.81 2-2.18 2-3.74C16 5.01 13.99 3 11.5 3S7 5.01 7 7.5c0 1.56.79 2.93 2 3.74zm9.84 4.63l-4.54-2.26c-.17-.07-.35-.11-.54-.11H13v-6c0-.83-.67-1.5-1.5-1.5S10 6.67 10 7.5v10.74l-3.43-.72c-.08-.01-.15-.03-.24-.03-.31 0-.59.13-.79.33l-.79.8 4.94 4.94c.27.27.65.44 1.06.44h6.79c.75 0 1.33-.55 1.44-1.28l.75-5.27c.01-.07.02-.14.02-.2 0-.62-.38-1.16-.91-1.38z"/></svg>
+        <svg class="cue-arrow r" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <span class="cue-text">Swipe to explore</span>
+    </div>
+    <div class="map-scroll" id="mapScroll">
     <div class="map" id="map" data-start="2013-01" data-end="2026-12">
       <div class="years" aria-hidden="true"><span>2013</span><span>2014</span><span>2015</span><span>2016</span><span>2017</span><span>2018</span><span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
       <div class="tl-row"><div class="tl-name">Work</div><div class="tl-body"><div class="tl-bar">
@@ -335,62 +371,17 @@
             <div class="seg c-edu" data-from="2017-09" data-to="2021-04" data-title="BA (Hons) Marketing, Digital Media &amp; Cloud Computing" data-sub="Dublin Business School · 2017 – 2021"></div>
             <div class="seg c-edu" data-from="2021-09" data-to="2022-07" data-title="Master's Degree in User Experience" data-sub="La Salle · 2021 – 2022"></div>
       </div></div></div>
-      <p class="legend">The BA and the Master's were completed while working.</p>
     </div>
-  </div>
-</section>
-
-<section id="programs">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div class="eyebrow">03 · Results</div>
-      <div><h2>Selected results</h2><p class="intro">Context, approach and outcome for four programs.</p></div>
     </div>
-    <div class="programs">
-      <article class="prog c0 reveal">
-        <div class="top"><div class="eyebrow">Dropbox · 2025–present</div><div class="metric">55</div><div class="metric-sub">product launches supported in 2026</div></div>
-        <dl>
-          <div><dt>Context</dt><dd>Each product change needs support teams ready before it reaches customers.</dd></div>
-          <div><dt>Approach</dt><dd>Own the CXS readiness plan for each launch: support impact assessment, agent tooling, knowledge content and release communications, aligned with Product and Engineering.</dd></div>
-          <div><dt>Outcome</dt><dd>55 launches supported in 2026, with readiness delivered ahead of rollout.</dd></div>
-        </dl>
-        <div class="tags"><span class="tag">Launch readiness</span><span class="tag">Enablement</span><span class="tag">Release comms</span></div>
-      </article>
-      <article class="prog c1 reveal">
-        <div class="top"><div class="eyebrow">Dropbox · 2024–2025</div><div class="metric">139K min</div><div class="metric-sub">saved in H1 2025 (≈ 2,300 hours)</div></div>
-        <dl>
-          <div><dt>Context</dt><dd>CXS set an AI-first direction for customer support.</dd></div>
-          <div><dt>Approach</dt><dd>Led the definition and delivery of the technology implementation, including agent and customer enablement.</dd></div>
-          <div><dt>Outcome</dt><dd>69,000 minutes saved in Q1 2025 and 70,000 in Q2 2025.</dd></div>
-        </dl>
-        <div class="tags"><span class="tag">AI implementation</span><span class="tag">Adoption</span><span class="tag">Program delivery</span></div>
-      </article>
-      <article class="prog c2 reveal">
-        <div class="top"><div class="eyebrow">Dropbox · 2019–2020</div><div class="metric">€1M+</div><div class="metric-sub">revenue impact in 2020</div></div>
-        <dl>
-          <div><dt>Context</dt><dd>A growing base of SMB customers needed scalable account support.</dd></div>
-          <div><dt>Approach</dt><dd>Managed renewals and provisioning for SMB accounts at scale, working with Deal Desk, Channel Operations, Finance and Technology.</dd></div>
-          <div><dt>Outcome</dt><dd>More than €1M in revenue impact during 2020.</dd></div>
-        </dl>
-        <div class="tags"><span class="tag">Account management</span><span class="tag">Renewals</span><span class="tag">Stakeholders</span></div>
-      </article>
-      <article class="prog c3 reveal">
-        <div class="top"><div class="eyebrow">Citibank · 2016–2019</div><div class="metric">50 / week</div><div class="metric-sub">manual emails removed</div></div>
-        <dl>
-          <div><dt>Context</dt><dd>Client requests arriving by email were logged manually.</dd></div>
-          <div><dt>Approach</dt><dd>Implemented automatic ticket logging in the CRM.</dd></div>
-          <div><dt>Outcome</dt><dd>50 fewer manual emails per week for the EMEA client experience team.</dd></div>
-        </dl>
-        <div class="tags"><span class="tag">Automation</span><span class="tag">CRM</span><span class="tag">Process improvement</span></div>
-      </article>
     </div>
+    <p class="legend" style="margin:16px 0 0;font-size:13px;color:var(--g700)">The BA and the Master's were completed while working.</p>
   </div>
 </section>
 
 <section id="experience">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="eyebrow">04 · Experience</div>
+      <div class="eyebrow">03 · Experience</div>
       <div><h2>Professional experience</h2></div>
     </div>
 
@@ -464,6 +455,53 @@
           </ul>
         </div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="programs">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="eyebrow">04 · Results</div>
+      <div><h2>Selected results</h2><p class="intro">Context, approach and outcome for four programs.</p></div>
+    </div>
+    <div class="programs">
+      <article class="prog c0 reveal">
+        <div class="top"><div class="eyebrow">Dropbox · 2025–present</div><div class="metric">55</div><div class="metric-sub">product launches supported in 2026</div></div>
+        <dl>
+          <div><dt>Context</dt><dd>Each product change needs support teams ready before it reaches customers.</dd></div>
+          <div><dt>Approach</dt><dd>Own the CXS readiness plan for each launch: support impact assessment, agent tooling, knowledge content and release communications, aligned with Product and Engineering.</dd></div>
+          <div><dt>Outcome</dt><dd>55 launches supported in 2026, with readiness delivered ahead of rollout.</dd></div>
+        </dl>
+        <div class="tags"><span class="tag">Launch readiness</span><span class="tag">Enablement</span><span class="tag">Release comms</span></div>
+      </article>
+      <article class="prog c1 reveal">
+        <div class="top"><div class="eyebrow">Dropbox · 2024–2025</div><div class="metric">139K min</div><div class="metric-sub">saved in H1 2025 (≈ 2,300 hours)</div></div>
+        <dl>
+          <div><dt>Context</dt><dd>CXS set an AI-first direction for customer support.</dd></div>
+          <div><dt>Approach</dt><dd>Led the definition and delivery of the technology implementation, including agent and customer enablement.</dd></div>
+          <div><dt>Outcome</dt><dd>69,000 minutes saved in Q1 2025 and 70,000 in Q2 2025.</dd></div>
+        </dl>
+        <div class="tags"><span class="tag">AI implementation</span><span class="tag">Adoption</span><span class="tag">Program delivery</span></div>
+      </article>
+      <article class="prog c2 reveal">
+        <div class="top"><div class="eyebrow">Dropbox · 2019–2020</div><div class="metric">€1M+</div><div class="metric-sub">revenue impact in 2020</div></div>
+        <dl>
+          <div><dt>Context</dt><dd>A growing base of SMB customers needed scalable account support.</dd></div>
+          <div><dt>Approach</dt><dd>Managed renewals and provisioning for SMB accounts at scale, working with Deal Desk, Channel Operations, Finance and Technology.</dd></div>
+          <div><dt>Outcome</dt><dd>More than €1M in revenue impact during 2020.</dd></div>
+        </dl>
+        <div class="tags"><span class="tag">Account management</span><span class="tag">Renewals</span><span class="tag">Stakeholders</span></div>
+      </article>
+      <article class="prog c3 reveal">
+        <div class="top"><div class="eyebrow">Citibank · 2016–2019</div><div class="metric">50 / week</div><div class="metric-sub">manual emails removed</div></div>
+        <dl>
+          <div><dt>Context</dt><dd>Client requests arriving by email were logged manually.</dd></div>
+          <div><dt>Approach</dt><dd>Implemented automatic ticket logging in the CRM.</dd></div>
+          <div><dt>Outcome</dt><dd>50 fewer manual emails per week for the EMEA client experience team.</dd></div>
+        </dl>
+        <div class="tags"><span class="tag">Automation</span><span class="tag">CRM</span><span class="tag">Process improvement</span></div>
+      </article>
     </div>
   </div>
 </section>
@@ -590,6 +628,22 @@
     });
   }
   layoutTimeline();
+  // On phones, open the timeline at the most recent years
+  const ms = document.getElementById('mapScroll');
+  const toRecent = () => { if (ms.scrollWidth > ms.clientWidth) ms.scrollLeft = ms.scrollWidth; };
+  toRecent();
+  addEventListener('load', toRecent);
+  addEventListener('pageshow', () => setTimeout(toRecent, 50));
+  // Until the visitor has swiped, show the latest years whenever the timeline comes into view
+  new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting && document.getElementById('swipeCue')) toRecent();
+  })).observe(ms);
+  // Hide the swipe hand once the visitor interacts with the timeline
+  const cue = document.getElementById('swipeCue');
+  const hideCue = () => { cue.classList.add('gone'); setTimeout(() => cue.remove(), 450); };
+  ms.addEventListener('scroll', () => { if (userTouched && ms.scrollLeft < ms.scrollWidth - ms.clientWidth - 12) hideCue(); }, { passive: true });
+  let userTouched = false;
+  ['touchstart', 'pointerdown', 'wheel'].forEach(ev => ms.addEventListener(ev, () => { userTouched = true; hideCue(); }, { once: true, passive: true }));
   document.fonts && document.fonts.ready.then(layoutTimeline);
   let rT; addEventListener('resize', () => { clearTimeout(rT); rT = setTimeout(layoutTimeline, 120); });
 
@@ -599,12 +653,39 @@
   }), { threshold: .12 });
   document.querySelectorAll('.reveal, #map').forEach(el => io.observe(el));
 
-  // Active nav link
-  const links = [...document.querySelectorAll('nav.top ul a')];
-  const spy = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
-  }), { rootMargin: '-45% 0px -50% 0px' });
-  document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
+  // Active nav link + scroll progress (keeps the active tab in view on phones)
+  const navList = document.querySelector('nav.top ul');
+  const links = [...navList.querySelectorAll('a')];
+  const secs = links.map(l => document.querySelector(l.getAttribute('href')));
+  const bar = document.getElementById('progress');
+  let current = null;
+  function onScroll() {
+    const y = scrollY, line = y + innerHeight * 0.35, max = document.documentElement.scrollHeight - innerHeight;
+    bar.style.width = (max > 0 ? y / max * 100 : 0) + '%';
+    let active = null;
+    secs.forEach((s, i) => { if (s.offsetTop <= line) active = i; });
+    if (y >= max - 4) active = secs.length - 1;
+    if (active !== current) {
+      current = active;
+      links.forEach((l, i) => l.classList.toggle('active', i === active));
+    }
+    keepActiveVisible();
+  }
+  // Centre the active tab in the mobile nav strip (positions measured relative to the strip itself)
+  let navT;
+  function keepActiveVisible() {
+    if (current === null || navList.scrollWidth <= navList.clientWidth) return;
+    clearTimeout(navT);
+    navT = setTimeout(() => {
+      const ul = navList.getBoundingClientRect(), a = links[current].getBoundingClientRect();
+      const fullyVisible = a.left >= ul.left + 16 && a.right <= ul.right - 28;
+      if (fullyVisible && Math.abs((a.left + a.width / 2) - (ul.left + ul.width / 2)) < ul.width / 4) return;
+      const target = navList.scrollLeft + (a.left - ul.left) - (ul.width - a.width) / 2;
+      navList.scrollTo({ left: Math.max(0, target), behavior: 'smooth' });
+    }, 60);
+  }
+  addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
 </script>
 </body>
 </html>

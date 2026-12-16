@@ -8,10 +8,22 @@
 <meta property="og:title" content="Ixabre Romanos Torcal | Program Manager, Customer Experience">
 <meta property="og:description" content="10+ years in customer experience, 7+ at Dropbox. Launch readiness, AI implementation, process improvement.">
 <meta property="og:type" content="profile">
+<!-- Link preview (WhatsApp, LinkedIn, Slack, iMessage...). Replace https://YOUR-USERNAME.github.io/cv/ with your site address in the 3 places below. -->
+<meta property="og:url" content="https://YOUR-USERNAME.github.io/cv/">
+<meta property="og:site_name" content="Ixabre Romanos Torcal · CV">
+<meta property="og:image" content="https://YOUR-USERNAME.github.io/cv/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ixabre Romanos Torcal, Program Manager in Customer Experience and AI Support, Dublin">
+<meta property="og:locale" content="en_IE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://YOUR-USERNAME.github.io/cv/og-image.png">
+<meta name="theme-color" content="#1E1919">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Schibsted+Grotesk:wght@500;600&display=swap" rel="stylesheet">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='8' fill='%231E1919'/><text x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='%23F7F5F2' text-anchor='middle'>IR</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='8' fill='%231E1919'/><text x='32' y='42' font-family='Arial' font-weight='700' font-size='22' letter-spacing='-0.5' fill='%23F7F5F2' text-anchor='middle'>IRT</text></svg>">
 <style>
   /* Dropbox brand palette — brand.dropbox.com/color */
   :root{
@@ -44,12 +56,18 @@
   nav.top{position:sticky;top:0;z-index:30;background:rgba(247,245,242,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--g200)}
   nav.top .wrap{display:flex;align-items:center;height:60px;gap:28px}
   .brand{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:600;color:var(--graphite);text-decoration:none;letter-spacing:-.01em}
-  .brand .mark{width:28px;height:28px;background:var(--blue);color:var(--coconut);display:grid;place-items:center;font-size:12px;border-radius:var(--r) var(--r) var(--r) 0}
+  .brand .name{white-space:nowrap}
+  .brand .mark{min-width:28px;height:28px;padding:0 6px;letter-spacing:.02em;background:var(--blue);color:var(--coconut);display:grid;place-items:center;font-size:12px;border-radius:var(--r) var(--r) var(--r) 0}
   nav.top ul{display:flex;gap:22px;list-style:none;margin:0 0 0 auto;padding:0}
   nav.top ul a{color:var(--g800);text-decoration:none;font-size:14.5px;font-weight:500;padding:6px 0;border-bottom:2px solid transparent;transition:color .25s var(--ease),border-color .25s var(--ease)}
   nav.top ul a:hover,nav.top ul a.active{color:var(--graphite);border-color:var(--blue)}
   nav.top .m-only{display:none}
   nav.top .progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--blue)}
+  /* Language toggle */
+  .lang{display:flex;flex:none;border:1px solid var(--g300);border-radius:999px;padding:2px;background:#fff}
+  .lang button{font:600 12.5px/1 var(--body);letter-spacing:.04em;border:0;background:transparent;color:var(--g800);padding:6px 10px;border-radius:999px;cursor:pointer;transition:background .25s var(--ease),color .25s var(--ease)}
+  .lang button[aria-pressed="true"]{background:var(--graphite);color:var(--coconut)}
+  .lang button:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
   .btn{display:inline-flex;align-items:center;gap:8px;font:600 15px/1 var(--body);text-decoration:none;padding:13px 18px;border-radius:var(--r);border:1.5px solid transparent;cursor:pointer;transition:background .25s var(--ease),color .25s var(--ease),border-color .25s var(--ease)}
   .btn.primary{background:var(--blue);color:#fff}
   .btn.primary:hover{background:#0050D4}
@@ -193,7 +211,15 @@
   .edu-card.top-grade .badge{background:var(--vargas)}
 
   /* Skills */
-  .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .skills{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+  .beyond{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;margin-top:56px;padding:36px;background:var(--graphite);color:var(--coconut);border-radius:var(--r-lg) var(--r-lg) var(--r-lg) 0}
+  .beyond .eyebrow{color:var(--g500);margin-bottom:12px}
+  .beyond h3{font-size:clamp(26px,3vw,34px);letter-spacing:-.025em;margin-bottom:14px}
+  .beyond p{color:var(--g200);font-size:16.5px;max-width:560px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
+  .chips li{padding:10px 16px;border-radius:999px;font-weight:600;font-size:14.5px;color:var(--graphite)}
+  .chips li small{font-weight:500;opacity:.75;margin-left:4px}
+  .chips .k1{background:var(--zen)} .chips .k2{background:var(--lime)} .chips .k3{background:var(--vargas)} .chips .k4{background:var(--pink)}
   .skill-col h3{font-size:17px;padding-top:12px;border-top:2px solid var(--graphite);margin-bottom:14px}
   .skill-col ul{list-style:none;margin:0;padding:0}
   .skill-col li{padding:9px 0;border-bottom:1px solid var(--g200);font-size:15px}
@@ -230,6 +256,7 @@
     nav.top ul a.active{background:var(--blue);color:#fff}
     nav.top .m-only{display:block}
     nav.top .btn{display:none}
+    .lang button{padding:6px 8px}
     .hero .summary{grid-template-columns:1fr;gap:28px}
     .hero .actions{justify-content:flex-start}
     .facts{grid-template-columns:repeat(2,1fr)}
@@ -238,6 +265,7 @@
     .sec-head,.about,.employer{grid-template-columns:1fr;gap:16px}
     .pillars,.programs,.edu{grid-template-columns:1fr}
     .skills{grid-template-columns:repeat(2,1fr)}
+    .beyond{grid-template-columns:1fr;gap:24px;padding:28px}
     .contact-grid{grid-template-columns:1fr}
     .contact-grid a + a{padding-left:0;border-left:0;border-top:1px solid rgba(255,255,255,.3)}
     section{padding:72px 0}
@@ -254,7 +282,7 @@
   /* Print: clean, ink-friendly */
   @media print{
     @page{margin:14mm}
-    nav.top,.hero .actions,.grid-lines,footer,#career{display:none!important}
+    nav.top,.lang,.hero .actions,.grid-lines,footer,#career{display:none!important}
     body{background:#fff;font-size:11px}
     .hero,#contact{background:#fff!important;color:var(--graphite)!important}
     .hero .wrap{padding-top:0}
@@ -273,17 +301,21 @@
 
 <nav class="top" aria-label="Main">
   <div class="wrap">
-    <a class="brand" href="#top"><span class="mark">IR</span><span class="name">Ixabre Romanos Torcal</span></a>
+    <a class="brand" href="#top"><span class="mark">IRT</span><span class="name">Ixabre Romanos Torcal</span></a>
     <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#career">Career</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#programs">Results</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li class="m-only"><a href="#contact">Contact</a></li>
+      <li><a href="#about" data-es="Perfil">About</a></li>
+      <li><a href="#career" data-es="Trayectoria">Career</a></li>
+      <li><a href="#experience" data-es="Experiencia">Experience</a></li>
+      <li><a href="#programs" data-es="Resultados">Results</a></li>
+      <li><a href="#education" data-es="Formación">Education</a></li>
+      <li><a href="#skills" data-es="Habilidades">Skills</a></li>
+      <li class="m-only"><a href="#contact" data-es="Contacto">Contact</a></li>
     </ul>
-    <a class="btn primary small" href="#contact">Contact</a>
+    <div class="lang" role="group" aria-label="Language / Idioma">
+      <button type="button" data-lang="en" aria-pressed="true" lang="en" title="English">EN</button>
+      <button type="button" data-lang="es" aria-pressed="false" lang="es" title="Español">ES</button>
+    </div>
+    <a class="btn primary small" href="#contact" data-es="Contacto">Contact</a>
   </div>
   <div class="progress" id="progress"></div>
 </nav>
@@ -291,21 +323,21 @@
 <header class="hero" id="top">
   <div class="grid-lines" aria-hidden="true"></div>
   <div class="wrap">
-    <div class="tagline"><span class="pulse"></span>Dublin, Ireland · English &amp; Spanish</div>
+    <div class="tagline"><span class="pulse"></span><span data-es="Dublín, Irlanda · Español e inglés">Dublin, Ireland · English &amp; Spanish</span></div>
     <h1>Ixabre<br>Romanos Torcal</h1>
     <p class="role">Launch Operations Program Manager · Dropbox</p>
     <div class="summary">
-      <p>Program manager with <strong>10+ years in customer-facing roles</strong> across banking and SaaS, including <strong>7+ years at Dropbox</strong>. I lead support launch readiness for Dropbox's Customer Experience &amp; Success (CXS) organisation, and previously led delivery of its AI-first support program.</p>
+      <p data-es="Más de diez años haciendo que los cambios de producto, las nuevas herramientas y la IA funcionen para clientes y equipos de soporte, &lt;strong&gt;siete de ellos en SaaS en Dropbox&lt;/strong&gt;. Sólida trayectoria en &lt;strong&gt;gestión de programas&lt;/strong&gt;: &lt;em&gt;launch readiness&lt;/em&gt;, implantación de IA y mejora de procesos en equipos globales. Máster en Experiencia de Usuario; bilingüe en español e inglés.">More than ten years making product changes, new tools and AI work for customers and support teams, including <strong>seven years in SaaS at Dropbox</strong>. Strong <strong>program management</strong> background in launch readiness, AI implementation and process improvement across global teams. Master's in User Experience; bilingual in English and Spanish.</p>
       <div class="actions">
-        <a class="btn primary" href="cv.pdf" download><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 2v9M4 7l4 4 4-4M2 14h12"/></svg>Download CV</a>
-        <a class="btn outline" href="mailto:ixabrearagon@gmail.com">Email me</a>
+        <a class="btn primary" href="cv.pdf" download><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 2v9M4 7l4 4 4-4M2 14h12"/></svg><span data-es="Descargar CV">Download CV</span></a>
+        <a class="btn outline" href="mailto:ixabrearagon@gmail.com" data-es="Escríbeme">Email me</a>
       </div>
     </div>
     <div class="facts">
-      <div class="fact"><b>55</b><span>product launches supported in 2026</span></div>
-      <div class="fact"><b>139K</b><span>minutes saved with AI support tooling, H1 2025</span></div>
-      <div class="fact"><b>€1M+</b><span>revenue impact from SMB accounts, 2020</span></div>
-      <div class="fact"><b>10+</b><span>years in customer experience</span></div>
+      <div class="fact"><b>55</b><span data-es="lanzamientos de producto coordinados en 2026">product launches supported in 2026</span></div>
+      <div class="fact"><b>139K</b><span data-es="minutos ahorrados con herramientas de IA para soporte, 1.&lt;sup&gt;er&lt;/sup&gt; semestre de 2025">minutes saved with AI support tooling, H1 2025</span></div>
+      <div class="fact"><b data-es="+1 M€">€1M+</b><span data-es="de impacto en ingresos con cuentas SMB, 2020">revenue impact from SMB accounts, 2020</span></div>
+      <div class="fact"><b>10+</b><span data-es="años de experiencia en Customer Experience">years in customer experience</span></div>
     </div>
   </div>
 </header>
@@ -315,25 +347,25 @@
 <section id="about">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="eyebrow">01 · Profile</div>
+      <div class="eyebrow" data-es="01 · Perfil">01 · Profile</div>
       <div>
-        <h2>Program management for customer support</h2>
-        <p class="intro">I work across Product, Engineering and support teams to get product changes, new tools and processes ready for customers and the agents who help them.</p>
+        <h2 data-es="Gestión de programas para soporte al cliente">Program management for customer support</h2>
+        <p class="intro" data-es="Trabajo con Producto, Ingeniería y los equipos de soporte para que los cambios de producto, las nuevas herramientas y los procesos estén listos para los clientes y para los agentes que los atienden.">I work across Product, Engineering and support teams to get product changes, new tools and processes ready for customers and the agents who help them.</p>
       </div>
     </div>
     <div class="about">
       <div></div>
       <div>
         <div class="pillars">
-          <div class="pillar p1 reveal"><h3>Launch readiness</h3><p>Readiness plans for product launches, covering agent enablement, knowledge content, tooling and release communications.</p></div>
-          <div class="pillar p2 reveal"><h3>AI in support operations</h3><p>Implementation of AI support tooling, with agent and customer enablement and adoption tracked against business goals.</p></div>
-          <div class="pillar p3 reveal"><h3>Process improvement</h3><p>Gap analysis, impact/effort prioritisation and new process design, informed by a Master's in User Experience.</p></div>
+          <div class="pillar p1 reveal"><h3 data-es="Preparación de lanzamientos">Launch readiness</h3><p data-es="Planes de &lt;em&gt;readiness&lt;/em&gt; para lanzamientos de producto: formación de agentes, base de conocimiento, herramientas y comunicación de cada &lt;em&gt;release&lt;/em&gt;.">Readiness plans for product launches, covering agent enablement, knowledge content, tooling and release communications.</p></div>
+          <div class="pillar p2 reveal"><h3 data-es="IA en operaciones de soporte">AI in support operations</h3><p data-es="Implantación de herramientas de IA para soporte, con formación de agentes y clientes y seguimiento de la adopción frente a los objetivos de negocio.">Implementation of AI support tooling, with agent and customer enablement and adoption tracked against business goals.</p></div>
+          <div class="pillar p3 reveal"><h3 data-es="Mejora de procesos">Process improvement</h3><p data-es="Análisis de &lt;em&gt;gaps&lt;/em&gt;, priorización por impacto/esfuerzo y diseño de nuevos procesos, con la base de un máster en Experiencia de Usuario.">Gap analysis, impact/effort prioritisation and new process design, informed by a Master's in User Experience.</p></div>
         </div>
-        <p class="eyebrow reveal" style="margin-bottom:14px">Core competencies</p>
+        <p class="eyebrow reveal" style="margin-bottom:14px" data-es="Competencias clave">Core competencies</p>
         <ul class="competencies reveal">
-          <li>Support launch readiness</li><li>Program &amp; portfolio management</li><li>Cross-functional alignment</li>
-          <li>Stakeholder management</li><li>AI implementation</li><li>Enablement &amp; adoption</li><li>Process improvement</li>
-          <li>Voice of the customer</li><li>Agile delivery</li><li>Renewals &amp; provisioning operations</li><li>SQL reporting</li><li>UX research</li>
+          <li data-es="Launch readiness de soporte">Support launch readiness</li><li data-es="Gestión de programas y portfolio">Program &amp; portfolio management</li><li data-es="Coordinación de equipos transversales">Cross-functional alignment</li>
+          <li data-es="Gestión de stakeholders">Stakeholder management</li><li data-es="Implantación de IA">AI implementation</li><li data-es="Formación y adopción (enablement)">Enablement &amp; adoption</li><li data-es="Mejora continua de procesos">Process improvement</li>
+          <li data-es="Voz del cliente (VoC)">Voice of the customer</li><li data-es="Metodologías agile">Agile delivery</li><li data-es="Operaciones de renovaciones y provisioning">Renewals &amp; provisioning operations</li><li data-es="Reporting con SQL">SQL reporting</li><li data-es="UX research">UX research</li>
         </ul>
       </div>
     </div>
@@ -343,10 +375,10 @@
 <section id="career">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="eyebrow">02 · Timeline</div>
-      <div><h2>2013 to present</h2><p class="intro">Roles and qualifications by year.</p></div>
+      <div class="eyebrow" data-es="02 · Trayectoria">02 · Timeline</div>
+      <div><h2 data-es="De 2013 a la actualidad">2013 to present</h2><p class="intro" data-es="Puestos y formación por año.">Roles and qualifications by year.</p></div>
     </div>
-    <p class="swipe-hint"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6 2 10l4 4M14 6l4 4-4 4M2 10h16"/></svg>Swipe sideways to see the full timeline</p>
+    <p class="swipe-hint"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6 2 10l4 4M14 6l4 4-4 4M2 10h16"/></svg><span data-es="Desliza para ver toda la trayectoria">Swipe sideways to see the full timeline</span></p>
     <div class="map-wrap">
     <div class="swipe-cue" id="swipeCue" aria-hidden="true">
       <div class="cue-pill">
@@ -354,83 +386,83 @@
         <svg class="cue-hand" viewBox="0 0 24 24"><path fill="currentColor" d="M9 11.24V7.5C9 6.12 10.12 5 11.5 5S14 6.12 14 7.5v3.74c1.21-.81 2-2.18 2-3.74C16 5.01 13.99 3 11.5 3S7 5.01 7 7.5c0 1.56.79 2.93 2 3.74zm9.84 4.63l-4.54-2.26c-.17-.07-.35-.11-.54-.11H13v-6c0-.83-.67-1.5-1.5-1.5S10 6.67 10 7.5v10.74l-3.43-.72c-.08-.01-.15-.03-.24-.03-.31 0-.59.13-.79.33l-.79.8 4.94 4.94c.27.27.65.44 1.06.44h6.79c.75 0 1.33-.55 1.44-1.28l.75-5.27c.01-.07.02-.14.02-.2 0-.62-.38-1.16-.91-1.38z"/></svg>
         <svg class="cue-arrow r" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </div>
-      <span class="cue-text">Swipe to explore</span>
+      <span class="cue-text" data-es="Desliza para explorar">Swipe to explore</span>
     </div>
     <div class="map-scroll" id="mapScroll">
     <div class="map" id="map" data-start="2013-01" data-end="2026-12">
       <div class="years" aria-hidden="true"><span>2013</span><span>2014</span><span>2015</span><span>2016</span><span>2017</span><span>2018</span><span>2019</span><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
-      <div class="tl-row"><div class="tl-name">Work</div><div class="tl-body"><div class="tl-bar">
+      <div class="tl-row"><div class="tl-name" data-es="Experiencia">Work</div><div class="tl-body"><div class="tl-bar">
             <div class="seg c-citi" data-from="2016-02" data-to="2019-01" data-title="EMEA Global Client Experience" data-sub="Citibank · 2016 – 2019"></div>
             <div class="seg c-dbx1" data-from="2019-02" data-to="2021-01" data-title="Customer Experience, Renewals &amp; Provisioning Specialist" data-sub="Dropbox · 2019 – 2021"></div>
             <div class="seg c-dbx2" data-from="2021-10" data-to="2024-09" data-title="CXS Provisioning Specialist &amp; Program Manager" data-sub="Dropbox · 2021 – 2024"></div>
             <div class="seg c-dbx3" data-from="2024-10" data-to="2025-09" data-title="CXS AI Implementation Program Manager" data-sub="Dropbox · 2024 – 2025"></div>
-            <div class="seg c-dbx4" data-from="2025-10" data-to="2026-12" data-title="CXS Launch Operations Program Manager" data-sub="Dropbox · 2025 – Present"></div>
+            <div class="seg c-dbx4" data-from="2025-10" data-to="2026-12" data-title="CXS Launch Operations Program Manager" data-sub="Dropbox · 2025 – Present" data-sub-es="Dropbox · 2025 – actualidad"></div>
       </div></div></div>
-      <div class="tl-row"><div class="tl-name">Education</div><div class="tl-body"><div class="tl-bar">
-            <div class="seg c-edu" data-from="2013-09" data-to="2015-07" data-title="Higher Certificate, Telecommunications &amp; Computer Systems" data-sub="Tiempos Modernos · 2013 – 2015"></div>
-            <div class="seg c-edu" data-from="2017-09" data-to="2021-04" data-title="BA (Hons) Marketing, Digital Media &amp; Cloud Computing" data-sub="Dublin Business School · 2017 – 2021"></div>
-            <div class="seg c-edu" data-from="2021-09" data-to="2022-07" data-title="Master's Degree in User Experience" data-sub="La Salle · 2021 – 2022"></div>
+      <div class="tl-row"><div class="tl-name" data-es="Formación">Education</div><div class="tl-body"><div class="tl-bar">
+            <div class="seg c-edu" data-from="2013-09" data-to="2015-07" data-title="Higher Certificate, Telecommunications &amp; Computer Systems" data-title-es="CFGS Sistemas de Telecomunicaciones e Informáticos" data-sub="Tiempos Modernos · 2013 – 2015"></div>
+            <div class="seg c-edu" data-from="2017-09" data-to="2021-04" data-title="BA (Hons) Marketing, Digital Media &amp; Cloud Computing" data-title-es="Grado (BA Hons) en Marketing, Medios Digitales y Cloud Computing" data-sub="Dublin Business School · 2017 – 2021"></div>
+            <div class="seg c-edu" data-from="2021-09" data-to="2022-07" data-title="Master's Degree in User Experience" data-title-es="Máster en Experiencia de Usuario" data-sub="La Salle · 2021 – 2022"></div>
       </div></div></div>
     </div>
     </div>
     </div>
-    <p class="legend" style="margin:16px 0 0;font-size:13px;color:var(--g700)">The BA and the Master's were completed while working.</p>
+    <p class="legend" style="margin:16px 0 0;font-size:13px;color:var(--g700)" data-es="El grado y el máster se cursaron en paralelo al trabajo.">The BA and the Master's were completed while working.</p>
   </div>
 </section>
 
 <section id="experience">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="eyebrow">03 · Experience</div>
-      <div><h2>Professional experience</h2></div>
+      <div class="eyebrow" data-es="03 · Experiencia">03 · Experience</div>
+      <div><h2 data-es="Experiencia profesional">Professional experience</h2></div>
     </div>
 
     <div class="employer reveal">
       <div class="who">
         <div class="co"><img class="logo" src="https://www.google.com/s2/favicons?domain=dropbox.com&amp;sz=128" alt="Dropbox logo" width="48" height="48" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo fallback',textContent:'D'}))"><h3>Dropbox</h3></div>
-        <p class="co-type">Global SaaS company</p>
-        <p>Customer Experience &amp; Success (CXS) · Dublin</p>
-        <span class="tenure">2019 – present · 4 roles</span>
+        <p class="co-type" data-es="Empresa SaaS global">Global SaaS company</p>
+        <p data-es="Customer Experience &amp;amp; Success (CXS) · Dublín">Customer Experience &amp; Success (CXS) · Dublin</p>
+        <span class="tenure" data-es="2019 – actualidad · 4 puestos">2019 – present · 4 roles</span>
       </div>
       <div class="roles">
         <div class="role">
-          <div class="when">Sep 2025 – Present · Dublin</div>
+          <div class="when" data-es="sep. 2025 – actualidad · Dublín">Sep 2025 – Present · Dublin</div>
           <h4>CXS Launch Operations Program Manager</h4>
           <ul>
-            <li>Own support launch readiness for CXS, partnering with Product, Engineering and customer-facing teams on each release.</li>
-            <li>Supported <span class="hl">55 product launches in 2026</span>.</li>
-            <li>Assess the support impact of upcoming product changes and define readiness requirements for agents.</li>
-            <li>Coordinate launch deliverables (tooling, knowledge content and release communications) and track them through rollout to minimise customer friction.</li>
+            <li data-es="Responsable del &lt;em&gt;launch readiness&lt;/em&gt; de soporte en CXS, en colaboración con Producto, Ingeniería y los equipos de cara al cliente en cada &lt;em&gt;release&lt;/em&gt;.">Own support launch readiness for CXS, partnering with Product, Engineering and customer-facing teams on each release.</li>
+            <li data-es="Preparación del soporte para &lt;span class=&quot;hl&quot;&gt;55 lanzamientos de producto en 2026&lt;/span&gt;.">Supported <span class="hl">55 product launches in 2026</span>.</li>
+            <li data-es="Evaluación del impacto en soporte de los próximos cambios de producto y definición de los requisitos de preparación para los agentes.">Assess the support impact of upcoming product changes and define readiness requirements for agents.</li>
+            <li data-es="Coordinación de los entregables de cada lanzamiento (herramientas, base de conocimiento y comunicaciones) y seguimiento hasta el despliegue para reducir la fricción con el cliente.">Coordinate launch deliverables (tooling, knowledge content and release communications) and track them through rollout to minimise customer friction.</li>
           </ul>
         </div>
         <div class="role">
-          <div class="when">Sep 2024 – Sep 2025 · Dublin (remote)</div>
+          <div class="when" data-es="sep. 2024 – sep. 2025 · Dublín (remoto)">Sep 2024 – Sep 2025 · Dublin (remote)</div>
           <h4>CXS AI Implementation Program Manager</h4>
           <ul>
-            <li>Led delivery of the CXS AI-first support program, from requirements definition through implementation.</li>
-            <li>Managed agent and customer enablement for the new AI tooling and aligned milestones with CXS business goals.</li>
-            <li>Saved <span class="hl">69,000 minutes in Q1 2025</span> and <span class="hl">70,000 minutes in Q2 2025</span>.</li>
+            <li data-es="Liderazgo del programa de soporte &lt;em&gt;AI-first&lt;/em&gt; de CXS, desde la definición de requisitos hasta la implantación.">Led delivery of the CXS AI-first support program, from requirements definition through implementation.</li>
+            <li data-es="Gestión de la formación de agentes y clientes en las nuevas herramientas de IA y alineación de los hitos con los objetivos de negocio de CXS.">Managed agent and customer enablement for the new AI tooling and aligned milestones with CXS business goals.</li>
+            <li data-es="Ahorro de &lt;span class=&quot;hl&quot;&gt;69.000 minutos en el primer trimestre de 2025&lt;/span&gt; y &lt;span class=&quot;hl&quot;&gt;70.000 en el segundo&lt;/span&gt;.">Saved <span class="hl">69,000 minutes in Q1 2025</span> and <span class="hl">70,000 minutes in Q2 2025</span>.</li>
           </ul>
         </div>
         <div class="role past">
-          <div class="when">Oct 2021 – Sep 2024 · Dublin (remote)</div>
+          <div class="when" data-es="oct. 2021 – sep. 2024 · Dublín (remoto)">Oct 2021 – Sep 2024 · Dublin (remote)</div>
           <h4>CXS Provisioning Specialist &amp; Program Manager</h4>
           <ul>
-            <li>Managed a portfolio of <span class="hl">4–5 concurrent cross-functional projects</span>, each aligned with CXS and company objectives.</li>
-            <li>Built project plans in line with departmental strategy and organisational goals.</li>
-            <li>Identified process gaps and prioritised improvements using an impact/effort matrix; designed and rolled out new processes.</li>
-            <li>Ran a monthly product feedback loop with Engineering and recommended UX improvements for CXS-owned projects.</li>
-            <li>Worked with stakeholders in an agile setup to improve the product and internal tools; took part in hiring and onboarding.</li>
+            <li data-es="Gestión de un portfolio de &lt;span class=&quot;hl&quot;&gt;4–5 proyectos transversales simultáneos&lt;/span&gt;, alineados con los objetivos de CXS y de la compañía.">Managed a portfolio of <span class="hl">4–5 concurrent cross-functional projects</span>, each aligned with CXS and company objectives.</li>
+            <li data-es="Elaboración de planes de proyecto acordes con la estrategia del departamento y los objetivos de la organización.">Built project plans in line with departmental strategy and organisational goals.</li>
+            <li data-es="Detección de &lt;em&gt;gaps&lt;/em&gt; en los procesos y priorización de mejoras con una matriz impacto/esfuerzo; diseño e implantación de nuevos procesos.">Identified process gaps and prioritised improvements using an impact/effort matrix; designed and rolled out new processes.</li>
+            <li data-es="Gestión de un ciclo mensual de &lt;em&gt;feedback&lt;/em&gt; de producto con Ingeniería y propuesta de mejoras de UX para los proyectos de CXS.">Ran a monthly product feedback loop with Engineering and recommended UX improvements for CXS-owned projects.</li>
+            <li data-es="Trabajo con &lt;em&gt;stakeholders&lt;/em&gt; en un entorno agile para mejorar el producto y las herramientas internas; participación en procesos de selección y &lt;em&gt;onboarding&lt;/em&gt;.">Worked with stakeholders in an agile setup to improve the product and internal tools; took part in hiring and onboarding.</li>
           </ul>
         </div>
         <div class="role past">
-          <div class="when">Feb 2019 – Jan 2021 · Dublin</div>
+          <div class="when" data-es="feb. 2019 – ene. 2021 · Dublín">Feb 2019 – Jan 2021 · Dublin</div>
           <h4>Customer Experience, Renewals &amp; Provisioning Specialist</h4>
           <ul>
-            <li>Subject-matter expert for the operations team, supporting internal and external customers globally between Sales and CX Systems.</li>
-            <li>Managed a scaled portfolio of fast-growing SMB accounts, with <span class="hl">€1M+ revenue impact in 2020</span>.</li>
-            <li>Worked with Deal Desk, Channel Operations, Finance and Technology on renewals and account provisioning.</li>
-            <li>Identified and quantified an inefficiency in the internal Zingtree tool through ticket and escalation analysis.</li>
+            <li data-es="Referente (SME) del equipo de operaciones, con soporte global a clientes internos y externos entre Ventas y CX Systems.">Subject-matter expert for the operations team, supporting internal and external customers globally between Sales and CX Systems.</li>
+            <li data-es="Gestión de una cartera de cuentas SMB en rápido crecimiento, con un &lt;span class=&quot;hl&quot;&gt;impacto en ingresos de más de 1 M€ en 2020&lt;/span&gt;.">Managed a scaled portfolio of fast-growing SMB accounts, with <span class="hl">€1M+ revenue impact in 2020</span>.</li>
+            <li data-es="Colaboración con Deal Desk, Channel Operations, Finanzas y Tecnología en renovaciones y &lt;em&gt;provisioning&lt;/em&gt; de cuentas.">Worked with Deal Desk, Channel Operations, Finance and Technology on renewals and account provisioning.</li>
+            <li data-es="Detección y cuantificación de una ineficiencia en la herramienta interna Zingtree mediante el análisis de tickets y escalados.">Identified and quantified an inefficiency in the internal Zingtree tool through ticket and escalation analysis.</li>
           </ul>
         </div>
       </div>
@@ -439,19 +471,19 @@
     <div class="employer reveal">
       <div class="who">
         <div class="co"><img class="logo" src="https://www.google.com/s2/favicons?domain=citi.com&amp;sz=128" alt="Citi logo" width="48" height="48" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'logo fallback',textContent:'C'}))"><h3>Citibank</h3></div>
-        <p class="co-type">Global bank</p>
-        <p>EMEA Client Experience · Dublin</p>
-        <span class="tenure">2016 – 2019 · 3 years</span>
+        <p class="co-type" data-es="Banca global">Global bank</p>
+        <p data-es="EMEA Client Experience · Dublín">EMEA Client Experience · Dublin</p>
+        <span class="tenure" data-es="2016 – 2019 · 3 años">2016 – 2019 · 3 years</span>
       </div>
       <div class="roles">
         <div class="role past">
-          <div class="when">Feb 2016 – Jan 2019 · Dublin</div>
+          <div class="when" data-es="feb. 2016 – ene. 2019 · Dublín">Feb 2016 – Jan 2019 · Dublin</div>
           <h4>EMEA Global Client Experience</h4>
           <ul>
-            <li>Managed the top 5 platinum client accounts in EMEA and maintained long-term partnerships with them.</li>
-            <li>Project owner for the Citibank API project, coordinating clients and technical teams on data migration and secure data transfer.</li>
-            <li>Automated ticket logging in the CRM, <span class="hl">removing 50 manual emails per week</span>.</li>
-            <li>Trained clients on the platform's capabilities to help them meet their business goals.</li>
+            <li data-es="Gestión de las 5 principales cuentas &lt;em&gt;platinum&lt;/em&gt; de EMEA y relación con ellas a largo plazo.">Managed the top 5 platinum client accounts in EMEA and maintained long-term partnerships with them.</li>
+            <li data-es="Project owner del proyecto de API de Citibank: coordinación de clientes y equipos técnicos en la migración y la transferencia segura de datos.">Project owner for the Citibank API project, coordinating clients and technical teams on data migration and secure data transfer.</li>
+            <li data-es="Automatización del registro de tickets en el CRM, &lt;span class=&quot;hl&quot;&gt;con 50 emails manuales menos a la semana&lt;/span&gt;.">Automated ticket logging in the CRM, <span class="hl">removing 50 manual emails per week</span>.</li>
+            <li data-es="Formación a clientes sobre las funcionalidades de la plataforma para ayudarles a cumplir sus objetivos de negocio.">Trained clients on the platform's capabilities to help them meet their business goals.</li>
           </ul>
         </div>
       </div>
@@ -462,45 +494,45 @@
 <section id="programs">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="eyebrow">04 · Results</div>
-      <div><h2>Selected results</h2><p class="intro">Context, approach and outcome for four programs.</p></div>
+      <div class="eyebrow" data-es="04 · Resultados">04 · Results</div>
+      <div><h2 data-es="Resultados destacados">Selected results</h2><p class="intro" data-es="Contexto, enfoque y resultado de cuatro programas.">Context, approach and outcome for four programs.</p></div>
     </div>
     <div class="programs">
       <article class="prog c0 reveal">
-        <div class="top"><div class="eyebrow">Dropbox · 2025–present</div><div class="metric">55</div><div class="metric-sub">product launches supported in 2026</div></div>
+        <div class="top"><div class="eyebrow" data-es="Dropbox · 2025–actualidad">Dropbox · 2025–present</div><div class="metric">55</div><div class="metric-sub" data-es="lanzamientos de producto coordinados en 2026">product launches supported in 2026</div></div>
         <dl>
-          <div><dt>Context</dt><dd>Each product change needs support teams ready before it reaches customers.</dd></div>
-          <div><dt>Approach</dt><dd>Own the CXS readiness plan for each launch: support impact assessment, agent tooling, knowledge content and release communications, aligned with Product and Engineering.</dd></div>
-          <div><dt>Outcome</dt><dd>55 launches supported in 2026, with readiness delivered ahead of rollout.</dd></div>
+          <div><dt data-es="Contexto">Context</dt><dd data-es="Cada cambio de producto exige que los equipos de soporte estén preparados antes de que llegue al cliente.">Each product change needs support teams ready before it reaches customers.</dd></div>
+          <div><dt data-es="Enfoque">Approach</dt><dd data-es="Responsable del plan de &lt;em&gt;readiness&lt;/em&gt; de CXS en cada lanzamiento: evaluación del impacto en soporte, herramientas para agentes, base de conocimiento y comunicaciones, en coordinación con Producto e Ingeniería.">Own the CXS readiness plan for each launch: support impact assessment, agent tooling, knowledge content and release communications, aligned with Product and Engineering.</dd></div>
+          <div><dt data-es="Resultado">Outcome</dt><dd data-es="55 lanzamientos en 2026, con el soporte preparado antes de cada despliegue.">55 launches supported in 2026, with readiness delivered ahead of rollout.</dd></div>
         </dl>
-        <div class="tags"><span class="tag">Launch readiness</span><span class="tag">Enablement</span><span class="tag">Release comms</span></div>
+        <div class="tags"><span class="tag">Launch readiness</span><span class="tag">Enablement</span><span class="tag" data-es="Comunicación de releases">Release comms</span></div>
       </article>
       <article class="prog c1 reveal">
-        <div class="top"><div class="eyebrow">Dropbox · 2024–2025</div><div class="metric">139K min</div><div class="metric-sub">saved in H1 2025 (≈ 2,300 hours)</div></div>
+        <div class="top"><div class="eyebrow">Dropbox · 2024–2025</div><div class="metric">139K min</div><div class="metric-sub" data-es="ahorrados en el 1.&lt;sup&gt;er&lt;/sup&gt; semestre de 2025 (≈ 2.300 horas)">saved in H1 2025 (≈ 2,300 hours)</div></div>
         <dl>
-          <div><dt>Context</dt><dd>CXS set an AI-first direction for customer support.</dd></div>
-          <div><dt>Approach</dt><dd>Led the definition and delivery of the technology implementation, including agent and customer enablement.</dd></div>
-          <div><dt>Outcome</dt><dd>69,000 minutes saved in Q1 2025 and 70,000 in Q2 2025.</dd></div>
+          <div><dt data-es="Contexto">Context</dt><dd data-es="CXS apostó por un modelo de soporte &lt;em&gt;AI-first&lt;/em&gt;.">CXS set an AI-first direction for customer support.</dd></div>
+          <div><dt data-es="Enfoque">Approach</dt><dd data-es="Liderazgo de la definición e implantación de la tecnología, incluida la formación de agentes y clientes.">Led the definition and delivery of the technology implementation, including agent and customer enablement.</dd></div>
+          <div><dt data-es="Resultado">Outcome</dt><dd data-es="69.000 minutos ahorrados en el primer trimestre de 2025 y 70.000 en el segundo.">69,000 minutes saved in Q1 2025 and 70,000 in Q2 2025.</dd></div>
         </dl>
-        <div class="tags"><span class="tag">AI implementation</span><span class="tag">Adoption</span><span class="tag">Program delivery</span></div>
+        <div class="tags"><span class="tag" data-es="Implantación de IA">AI implementation</span><span class="tag" data-es="Adopción">Adoption</span><span class="tag" data-es="Delivery de programas">Program delivery</span></div>
       </article>
       <article class="prog c2 reveal">
-        <div class="top"><div class="eyebrow">Dropbox · 2019–2020</div><div class="metric">€1M+</div><div class="metric-sub">revenue impact in 2020</div></div>
+        <div class="top"><div class="eyebrow">Dropbox · 2019–2020</div><div class="metric" data-es="+1 M€">€1M+</div><div class="metric-sub" data-es="de impacto en ingresos en 2020">revenue impact in 2020</div></div>
         <dl>
-          <div><dt>Context</dt><dd>A growing base of SMB customers needed scalable account support.</dd></div>
-          <div><dt>Approach</dt><dd>Managed renewals and provisioning for SMB accounts at scale, working with Deal Desk, Channel Operations, Finance and Technology.</dd></div>
-          <div><dt>Outcome</dt><dd>More than €1M in revenue impact during 2020.</dd></div>
+          <div><dt data-es="Contexto">Context</dt><dd data-es="Una base creciente de clientes SMB necesitaba una gestión de cuentas escalable.">A growing base of SMB customers needed scalable account support.</dd></div>
+          <div><dt data-es="Enfoque">Approach</dt><dd data-es="Gestión a escala de renovaciones y &lt;em&gt;provisioning&lt;/em&gt; de cuentas SMB, junto a Deal Desk, Channel Operations, Finanzas y Tecnología.">Managed renewals and provisioning for SMB accounts at scale, working with Deal Desk, Channel Operations, Finance and Technology.</dd></div>
+          <div><dt data-es="Resultado">Outcome</dt><dd data-es="Más de 1 M€ de impacto en ingresos durante 2020.">More than €1M in revenue impact during 2020.</dd></div>
         </dl>
-        <div class="tags"><span class="tag">Account management</span><span class="tag">Renewals</span><span class="tag">Stakeholders</span></div>
+        <div class="tags"><span class="tag" data-es="Gestión de cuentas">Account management</span><span class="tag" data-es="Renovaciones">Renewals</span><span class="tag">Stakeholders</span></div>
       </article>
       <article class="prog c3 reveal">
-        <div class="top"><div class="eyebrow">Citibank · 2016–2019</div><div class="metric">50 / week</div><div class="metric-sub">manual emails removed</div></div>
+        <div class="top"><div class="eyebrow">Citibank · 2016–2019</div><div class="metric" data-es="50 / semana">50 / week</div><div class="metric-sub" data-es="emails manuales eliminados">manual emails removed</div></div>
         <dl>
-          <div><dt>Context</dt><dd>Client requests arriving by email were logged manually.</dd></div>
-          <div><dt>Approach</dt><dd>Implemented automatic ticket logging in the CRM.</dd></div>
-          <div><dt>Outcome</dt><dd>50 fewer manual emails per week for the EMEA client experience team.</dd></div>
+          <div><dt data-es="Contexto">Context</dt><dd data-es="Las solicitudes de clientes que llegaban por email se registraban a mano.">Client requests arriving by email were logged manually.</dd></div>
+          <div><dt data-es="Enfoque">Approach</dt><dd data-es="Implantación del registro automático de tickets en el CRM.">Implemented automatic ticket logging in the CRM.</dd></div>
+          <div><dt data-es="Resultado">Outcome</dt><dd data-es="50 emails manuales menos a la semana para el equipo de Client Experience de EMEA.">50 fewer manual emails per week for the EMEA client experience team.</dd></div>
         </dl>
-        <div class="tags"><span class="tag">Automation</span><span class="tag">CRM</span><span class="tag">Process improvement</span></div>
+        <div class="tags"><span class="tag" data-es="Automatización">Automation</span><span class="tag">CRM</span><span class="tag" data-es="Mejora de procesos">Process improvement</span></div>
       </article>
     </div>
   </div>
@@ -509,28 +541,28 @@
 <section id="education" style="background:#fff;border-top:1px solid var(--g200);border-bottom:1px solid var(--g200)">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="eyebrow">05 · Education</div>
-      <div><h2>Education</h2></div>
+      <div class="eyebrow" data-es="05 · Formación">05 · Education</div>
+      <div><h2 data-es="Formación">Education</h2></div>
     </div>
     <div class="edu">
       <div class="edu-card reveal">
-        <div class="when">Sep 2021 – Jul 2022 · Barcelona</div>
-        <h3>Master's Degree in User Experience</h3>
+        <div class="when" data-es="sep. 2021 – jul. 2022 · Barcelona">Sep 2021 – Jul 2022 · Barcelona</div>
+        <h3 data-es="Máster en Experiencia de Usuario (UX)">Master's Degree in User Experience</h3>
         <div class="school">La Salle</div>
-        <div class="thesis">"An improvement of the CUPRA car configurator's user experience"</div>
-        <span class="badge">Final grade 80%</span>
+        <div class="thesis" data-es="TFM: «Mejora de la experiencia de usuario del configurador de coches de CUPRA»">"An improvement of the CUPRA car configurator's user experience"</div>
+        <span class="badge" data-es="Nota final: 8/10">Final grade 80%</span>
       </div>
       <div class="edu-card top-grade reveal">
-        <div class="when">Sep 2017 – Apr 2021 · Dublin</div>
-        <h3>BA (Hons) Marketing, Digital Media &amp; Cloud Computing</h3>
+        <div class="when" data-es="sep. 2017 – abr. 2021 · Dublín">Sep 2017 – Apr 2021 · Dublin</div>
+        <h3 data-es="Grado (BA Hons) en Marketing, Medios Digitales y Cloud Computing">BA (Hons) Marketing, Digital Media &amp; Cloud Computing</h3>
         <div class="school">Dublin Business School</div>
-        <div class="thesis">"How consumer behavior adapts to a global pandemic in Ireland, and its effects on industry"</div>
-        <span class="badge">First Class Honours</span>
+        <div class="thesis" data-es="TFG: «Cómo se adapta el comportamiento del consumidor a una pandemia global en Irlanda y sus efectos en la industria»">"How consumer behavior adapts to a global pandemic in Ireland, and its effects on industry"</div>
+        <span class="badge" data-es="First Class Honours">First Class Honours</span>
       </div>
       <div class="edu-card reveal">
-        <div class="when">Sep 2013 – Jul 2015 · Zaragoza</div>
-        <h3>Higher Certificate in Telecommunications &amp; Computer Systems</h3>
-        <div class="school">Tiempos Modernos School</div>
+        <div class="when" data-es="sep. 2013 – jul. 2015 · Zaragoza">Sep 2013 – Jul 2015 · Zaragoza</div>
+        <h3 data-es="CFGS en Sistemas de Telecomunicaciones e Informáticos">Higher Certificate in Telecommunications &amp; Computer Systems</h3>
+        <div class="school" data-es="Colegio Tiempos Modernos">Tiempos Modernos School</div>
       </div>
     </div>
   </div>
@@ -539,23 +571,33 @@
 <section id="skills">
   <div class="wrap">
     <div class="sec-head reveal">
-      <div class="eyebrow">06 · Skills</div>
-      <div><h2>Skills</h2></div>
+      <div class="eyebrow" data-es="06 · Habilidades">06 · Skills</div>
+      <div><h2 data-es="Habilidades">Skills</h2></div>
     </div>
     <div class="skills">
-      <div class="skill-col reveal"><h3>Program management</h3><ul>
-        <li>Project and program planning</li><li>Agile delivery</li><li>Impact/effort prioritisation</li><li>SWOT, PESTLE, Business Model Canvas, 7Ps</li><li>Hiring and onboarding</li></ul></div>
-      <div class="skill-col reveal"><h3>Technical and data</h3><ul>
-        <li>Cloud, SaaS and IaaS</li><li>SQL for measurement and reporting</li><li>AI support tooling</li><li>HTML, CSS, Bootstrap</li><li>UX research and design</li></ul></div>
+      <div class="skill-col reveal"><h3 data-es="Gestión de programas">Program management</h3><ul>
+        <li data-es="Planificación de proyectos y programas">Project and program planning</li><li data-es="Metodologías agile">Agile delivery</li><li data-es="Priorización impacto/esfuerzo">Impact/effort prioritisation</li><li data-es="DAFO, PESTEL, Business Model Canvas, 7P">SWOT, PESTLE, Business Model Canvas, 7Ps</li><li data-es="Selección y onboarding">Hiring and onboarding</li></ul></div>
+      <div class="skill-col reveal"><h3 data-es="Tecnología y datos">Technical and data</h3><ul>
+        <li data-es="Cloud, SaaS e IaaS">Cloud, SaaS and IaaS</li><li data-es="SQL para medición y reporting">SQL for measurement and reporting</li><li data-es="Herramientas de IA para soporte">AI support tooling</li><li>HTML, CSS, Bootstrap</li><li data-es="Investigación y diseño UX">UX research and design</li></ul></div>
       <div class="skill-col reveal"><h3>Marketing</h3><ul>
-        <li>Marketing strategy</li><li>SEO and SEM</li><li>Google Ads and Facebook campaigns</li><li>Customer-centric approach</li></ul></div>
-      <div class="skill-col reveal"><h3>Interpersonal</h3><ul>
-        <li>Communicating technical topics to non-technical audiences</li><li>Influencing stakeholders</li><li>Active listening</li><li>Emotional intelligence</li><li>Independent and adaptable</li></ul></div>
+        <li data-es="Estrategia de marketing">Marketing strategy</li><li data-es="SEO y SEM">SEO and SEM</li><li data-es="Campañas en Google Ads y Facebook">Google Ads and Facebook campaigns</li><li data-es="Orientación al cliente">Customer-centric approach</li></ul></div>
+      <div class="skill-col reveal"><h3 data-es="Soft skills">Interpersonal</h3><ul>
+        <li data-es="Comunicación de temas técnicos a perfiles no técnicos">Communicating technical topics to non-technical audiences</li><li data-es="Capacidad de influencia con stakeholders">Influencing stakeholders</li><li data-es="Escucha activa">Active listening</li><li data-es="Inteligencia emocional">Emotional intelligence</li><li data-es="Autonomía y adaptabilidad">Independent and adaptable</li></ul></div>
+      <div class="skill-col reveal"><h3 data-es="Idiomas">Languages</h3><ul>
+        <li data-es="Español · nativo">Spanish · native</li><li data-es="Inglés · bilingüe">English · bilingual</li></ul></div>
     </div>
-    <div class="pillars" style="margin:48px 0 0">
-      <div class="pillar reveal" style="background:var(--g100)"><h3>Languages</h3><p>English and Spanish (bilingual).</p></div>
-      <div class="pillar reveal" style="background:var(--g100)"><h3>Sport</h3><p>Handball (15 years) and skiing (17 years).</p></div>
-      <div class="pillar reveal" style="background:var(--g100)"><h3>Interests</h3><p>International cuisine.</p></div>
+    <div class="beyond reveal">
+      <div>
+        <p class="eyebrow" data-es="Más allá del CV">Beyond the CV</p>
+        <h3 data-es="Fuera del trabajo">Outside work</h3>
+        <p data-es="Donde mejor estoy es en movimiento, de viaje o en la cocina. Quince años de balonmano y diecisiete de esquí hacen que el trabajo en equipo y un poco de sana competitividad me salgan de forma natural. Viajo siempre que puedo y casi siempre vuelvo con una receta nueva que probar: la cocina internacional es mi forma de seguir explorando entre viaje y viaje.">Happiest when I'm moving, exploring or cooking. Fifteen years of handball and seventeen of skiing mean teamwork and a bit of healthy competition come naturally. I travel whenever I can and usually come home with a new recipe to try: international cooking is how I keep exploring between trips.</p>
+      </div>
+      <ul class="chips">
+        <li class="k1" data-es="Balonmano &lt;small&gt;15 años&lt;/small&gt;">Handball <small>15 years</small></li>
+        <li class="k2" data-es="Esquí &lt;small&gt;17 años&lt;/small&gt;">Skiing <small>17 years</small></li>
+        <li class="k3" data-es="Viajar">Travelling</li>
+        <li class="k4" data-es="Cocina internacional">International cooking</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -563,20 +605,19 @@
 <section id="contact">
   <div class="grid-lines" aria-hidden="true"></div>
   <div class="wrap">
-    <h2 class="reveal">Get in touch</h2>
-    <p class="lead reveal">Open to program management roles in CX operations, launch readiness and AI enablement. More detail on any of the work above is available on request.</p>
+    <h2 class="reveal" data-es="Hablemos">Get in touch</h2>
+    <p class="lead reveal" data-es="Disponibilidad para nuevos retos como Program Manager en operaciones de CX, &lt;em&gt;launch readiness&lt;/em&gt; e implantación de IA. Puedo ampliar información sobre cualquiera de estos proyectos.">Open to program management roles in CX operations, launch readiness and AI enablement. More detail on any of the work above is available on request.</p>
     <div class="contact-grid reveal">
       <a href="mailto:ixabrearagon@gmail.com"><small>Email</small><strong>ixabrearagon@gmail.com</strong></a>
-      <!-- Replace YOUR-PROFILE with your LinkedIn profile URL -->
-      <a href="https://www.linkedin.com/in/ixabre-romanos-torcal/" target="_blank" rel="noopener"><small>LinkedIn</small><strong>View profile →</strong></a>
-      <a href="cv.pdf" download><small>CV</small><strong>Download PDF ↓</strong></a>
+      <a href="https://www.linkedin.com/in/ixabre-romanos-torcal/" target="_blank" rel="noopener"><small>LinkedIn</small><strong data-es="Ver perfil →">View profile →</strong></a>
+      <a href="cv.pdf" download><small>CV</small><strong data-es="Descargar PDF ↓">Download PDF ↓</strong></a>
     </div>
   </div>
 </section>
 </main>
 
 <footer>
-  <div class="wrap"><span>© 2026 Ixabre Romanos Torcal</span><span>Updated December 2026</span></div>
+  <div class="wrap"><span>© 2026 Ixabre Romanos Torcal</span><span data-es="Actualizado en diciembre de 2026">Updated December 2026</span></div>
 </footer>
 
 <script>
@@ -686,6 +727,47 @@
   }
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();
+
+  // Language toggle: English is written in the page, Spanish lives in data-es / data-*-es attributes.
+  // Shareable Spanish link: add ?lang=es to the address.
+  const META = {
+    en: { title: document.title, desc: document.querySelector('meta[name=description]').content },
+    es: { title: 'Ixabre Romanos Torcal | Program Manager, Customer Experience',
+          desc: 'Program Manager con más de 10 años en Customer Experience, más de 7 en Dropbox. Launch readiness, implantación de IA y mejora de procesos. Dublín.' }
+  };
+  const langBtns = [...document.querySelectorAll('.lang button')];
+  function setLang(l, save) {
+    if (l !== 'es') l = 'en';
+    document.documentElement.lang = l;
+    document.querySelectorAll('[data-es]').forEach(el => {
+      if (el._en === undefined) el._en = el.innerHTML;
+      el.innerHTML = l === 'es' ? el.dataset.es : el._en;
+    });
+    document.querySelectorAll('.seg').forEach(el => ['title', 'sub'].forEach(k => {
+      const es = el.dataset[k + 'Es'];
+      if (!es) return;
+      if (el.dataset[k + 'En'] === undefined) el.dataset[k + 'En'] = el.dataset[k];
+      el.dataset[k] = l === 'es' ? es : el.dataset[k + 'En'];
+    }));
+    document.title = META[l].title;
+    document.querySelector('meta[name=description]').content = META[l].desc;
+    langBtns.forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === l));
+    if (save) {
+      try { localStorage.setItem('lang', l); } catch (e) {}
+      try {
+        const u = new URL(location.href);
+        l === 'es' ? u.searchParams.set('lang', 'es') : u.searchParams.delete('lang');
+        history.replaceState(null, '', u);
+      } catch (e) {}
+    }
+    layoutTimeline();
+    current = null; onScroll();
+  }
+  langBtns.forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang, true)));
+  let saved = null; try { saved = localStorage.getItem('lang'); } catch (e) {}
+  const initial = new URLSearchParams(location.search).get('lang') || saved ||
+    ((navigator.languages || [navigator.language || '']).some(x => /^es\b/i.test(x)) ? 'es' : 'en');
+  if (initial === 'es') setLang('es', false);
 </script>
 </body>
 </html>
